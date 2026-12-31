@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+*.env
+*.pem
+*.key
+
+# Local abandoned TTS tools & virtual environments (2.3 GB)
+tools/
+.venv/
+__pycache__/
+*.pyc
+
+# Large raw audio files (1 GB — served via Cloudflare R2 in production)
+audio/
+
+# Build / packaged archives
+dist/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
