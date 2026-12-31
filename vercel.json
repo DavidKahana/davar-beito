@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/database.js",
+      "destination": "https://davar-beito.pages.dev/api/database.js"
+    },
+    {
+      "source": "/audio/:path*",
+      "destination": "https://davar-beito.pages.dev/audio/:path*"
+    }
+  ]
+}
