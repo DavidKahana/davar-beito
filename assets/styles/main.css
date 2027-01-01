@@ -3322,19 +3322,26 @@ dialog::backdrop {
   }
 
   .topbar {
-    height: 60px;
-    padding: 0 16px;
-    grid-template-columns: 1fr auto;
+    height: calc(64px + env(safe-area-inset-top, 0px));
+    padding: env(safe-area-inset-top, 0px) 12px 0;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px;
+    box-shadow: var(--shadow-sm);
   }
 
   .brand {
-    font-size: 21px;
+    font-size: 20px;
+    gap: 8px;
+    min-width: 0;
+    min-height: 44px;
+    white-space: nowrap;
   }
 
   .brand-mark {
-    width: 30px;
-    height: 30px;
-    font-size: 18px;
+    width: 36px;
+    height: 36px;
+    font-size: 19px;
+    flex-shrink: 0;
   }
 
   .top-nav,
@@ -3342,15 +3349,30 @@ dialog::backdrop {
     display: none;
   }
 
+  .top-utils {
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
   .icon-btn {
-    width: 34px;
-    height: 34px;
-    font-size: 15px;
+    width: 44px;
+    height: 44px;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+
+  .top-donate,
+  .install-app {
+    min-height: 44px;
+    padding: 0 14px;
+    font-size: 13.5px;
+    white-space: nowrap;
   }
 
   .top-donate {
-    padding: 6px 13px;
-    font-size: 12.5px;
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
   }
 
   .wrap {
