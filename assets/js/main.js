@@ -130,6 +130,52 @@ function clearArticleUrl() {
   history.replaceState(null, '', url);
 }
 
+// Content coverage: empty books/items stay visible as part of the plan,
+// clearly marked "בקרוב" until real teachings are added.
+function teachingCount(section, item) {
+  return teachings.filter(t => t.section === section && t.item === item).length;
+}
+
+function bookContentStats(book) {
+  const count = teachings.filter(t => t.section === book.name).length;
+  const populated = book.items.filter(item => teachingCount(book.name, item) > 0).length;
+  return { count, populated, total: book.items.length };
+}
+
+function populatedSuggestions(section, item) {
+  const ordered = books.flatMap(book => book.items.map(name => ({ section: book.name, item: name })));
+  const current = ordered.findIndex(x => x.section === section && x.item === item);
+  const picks = [];
+  const add = candidate => {
+    if (candidate && teachingCount(candidate.section, candidate.item) > 0
+      && !picks.some(x => x.section === candidate.section && x.item === candidate.item)) picks.push(candidate);
+  };
+  if (current >= 0) {
+    add([...ordered.slice(0, current)].reverse().find(x => teachingCount(x.section, x.item) > 0));
+    add(ordered.slice(current + 1).find(x => teachingCount(x.section, x.item) > 0));
+  }
+  add({ section: 'חגים ומועדים', item: 'חנוכה' });
+  add({ section: 'שמות', item: 'שמות' });
+  add({ section: 'בראשית', item: 'בראשית' });
+  return picks.slice(0, 3);
+}
+
+function emptyTeachingState(section, item) {
+  const suggestions = populatedSuggestions(section, item);
+  return `
+    <div class="empty-state empty-teaching-state">
+      <span class="coming-soon-pill">בקרוב</span>
+      <h3>התוכן ל${esc(item)} עוד בדרך</h3>
+      <p>עדיין לא נוספו כאן דברי תורה. הספרייה מתמלאת בהדרגה, והחלק הזה נשאר כאן כחלק מהתוכנית.</p>
+      <p class="empty-teaching-note">בינתיים אפשר לקרוא מהתוכן שכבר עלה:</p>
+      <div class="empty-teaching-actions">
+        ${suggestions.map(x => `<button type="button" class="btn-outline" data-empty-s="${esc(x.section)}" data-empty-i="${esc(x.item)}">${esc(x.item)} · ${teachingCount(x.section, x.item)} דברי תורה</button>`).join('')}
+        <button type="button" class="btn-outline" data-home>לספרייה</button>
+        ${siteSettings.whatsappGroupUrl ? `<a class="btn-outline" href="${esc(siteSettings.whatsappGroupUrl)}" target="_blank" rel="noopener noreferrer">עדכונים בערוץ הוואטסאפ</a>` : ''}
+      </div>
+    </div>`;
+}
+
 // Weekly Reading via Hebcal
 function resolveParsha(ev) {
   const raw = ev?.hebrew || ev?.name?.he || ev?.title || ev?.name?.en || '';
@@ -191,9 +237,10 @@ async function hydrateWeeklyCard() {
     return;
   }
 
-  const count = teachings.filter(t => t.section === reading.section && t.item === reading.item).length;
+  const count = teachingCount(reading.section, reading.item);
   titleEl.textContent = `${reading.kind === 'פרשת השבוע' ? 'פרשת ' : ''}${reading.title}`;
-  metaEl.textContent = `${reading.shabbatHeb} · ישראל · ${count ? `${count} דברי תורה זמינים` : 'לעמוד הפרשה'}`;
+  metaEl.textContent = `${reading.shabbatHeb} · ישראל · ${count ? `${count} דברי תורה זמינים` : 'התוכן עוד בדרך · בקרוב'}`;
+  openBtn.textContent = count ? 'לקריאה בפרשה ←' : 'למה שכבר עלה ←';
 
   const key = `${reading.section}|${reading.item}`;
   const prev = storageGet('divreiTorahWeeklyReading');
@@ -329,25 +376,24 @@ export function home() {
     <div class="section-head">
       <div class="section-head-title">
         <h2>הספרייה</h2>
-        <span>בחרו חומש, חג או אירוע</span>
+        <span>בחרו חומש, חג או אירוע · התוכן מתווסף בהדרגה</span>
       </div>
     </div>
 
     <section class="shelf">
       ${books.map((b, i) => {
-        const count = teachings.filter(t => t.section === b.name).length;
-        const populated = new Set(teachings.filter(t => t.section === b.name).map(t => t.item)).size;
+        const { count, populated } = bookContentStats(b);
         const pct = b.items.length ? Math.round((populated / b.items.length) * 100) : 0;
-        const sub = i === 5 ? `${b.items.length} מועדים` : i === 6 ? `${b.items.length} אירועים` : `${b.items.length} פרשות`;
+        const unit = i === 5 ? 'מועדים' : i === 6 ? 'אירועים' : 'פרשות';
+        const coverage = `${populated} מתוך ${b.items.length} ${unit}`;
         return `
-          <button type="button" class="book-card ${count === 0 ? 'is-coming-soon' : ''}" data-book="${i}">
+          <button type="button" class="book-card ${count === 0 ? 'is-coming-soon' : ''}" data-book="${i}" aria-label="${esc(b.name)}${count === 0 ? ' — בקרוב, התוכן יתווסף בהמשך' : ` — ${count} דברי תורה`}">
             <div class="book-card-top">
               <span class="book-name">${esc(b.name)}</span>
               ${count === 0 ? '<span class="coming-soon-pill">בקרוב</span>' : '<span class="book-chev" aria-hidden="true">←</span>'}
             </div>
             <div class="book-meta">
-              <span class="book-count">${count}</span>
-              <span>דברי תורה · ${sub}</span>
+              ${count ? `<span class="book-count">${count}</span><span>דברי תורה · ${coverage}</span>` : `<span>התוכן יתווסף בהמשך · ${coverage}</span>`}
             </div>
             <div class="book-progress-track" aria-hidden="true">
               <div class="book-progress-fill" style="width:${pct}%"></div>
@@ -494,26 +540,32 @@ export function showBook(book) {
         <label style="display:inline-flex;align-items:center;gap:8px">
           מעבר מהיר:
           <select id="bookJump">
-            ${books.map(b => `<option value="${esc(b.name)}" ${b.name === book.name ? 'selected' : ''}>${esc(b.name)}</option>`).join('')}
+            ${books.map(b => `<option value="${esc(b.name)}" ${b.name === book.name ? 'selected' : ''}>${esc(b.name)}${bookContentStats(b).count === 0 ? ' · בקרוב' : ''}</option>`).join('')}
           </select>
         </label>
         <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
-          <span>יש תוכן ב־<strong>${populated.length}</strong> מתוך ${book.items.length}</span>
-          <button type="button" class="filter-toggle" id="filterContent" aria-pressed="${onlyWithContent}">
+          <span>יש תוכן ב־<strong>${populated.length}</strong> מתוך ${book.items.length}${populated.length < book.items.length ? ' · השאר יתווסף בהמשך' : ''}</span>
+          ${populated.length && populated.length < book.items.length ? `<button type="button" class="filter-toggle" id="filterContent" aria-pressed="${onlyWithContent}">
             ${onlyWithContent ? 'הצגת הכול' : 'רק עם תוכן'}
-          </button>
+          </button>` : ''}
         </div>
       </div>
 
+      ${populated.length === 0 ? `<div class="content-progress-note"><strong>בקרוב.</strong> החלק הזה עדיין בבנייה והתוכן יתווסף בהדרגה. בינתיים אפשר לחזור לספרייה ולקרוא מהחלקים שכבר עלו.</div>` : ''}
       <section class="items-grid">
         ${display.length ? display.map(item => {
-          const count = teachings.filter(t => t.section === book.name && t.item === item).length;
+          const count = teachingCount(book.name, item);
           const read = isRead(book.name, item);
+          if (!count) return `
+            <div class="item-card is-coming-soon" aria-label="${esc(item)} — בקרוב">
+              <span class="item-card-title">${esc(item)}</span>
+              <span class="item-card-meta"><span class="coming-soon-pill">בקרוב</span><span>עדיין אין דברי תורה</span></span>
+            </div>`;
           return `
-            <button type="button" class="item-card ${count ? 'has-content' : ''}" data-item="${esc(item)}">
+            <button type="button" class="item-card has-content" data-item="${esc(item)}">
               <span class="item-card-title">${esc(item)}</span>
               <span class="item-card-meta">
-                <strong>${count ? `${count} ${count === 1 ? 'דבר תורה' : 'דברי תורה'}` : 'עדיין ללא תוכן'}</strong>
+                <strong>${count} ${count === 1 ? 'דבר תורה' : 'דברי תורה'}</strong>
                 ${read ? '<span class="read-badge">✓ נקראה</span>' : ''}
               </span>
             </button>
@@ -524,7 +576,8 @@ export function showBook(book) {
 
     app.querySelectorAll('[data-home]').forEach(b => b.onclick = home);
     document.getElementById('bookJump').onchange = e => showBook(books.find(b => b.name === e.target.value));
-    document.getElementById('filterContent').onclick = () => { onlyWithContent = !onlyWithContent; render(); };
+    const filterBtn = document.getElementById('filterContent');
+    if (filterBtn) filterBtn.onclick = () => { onlyWithContent = !onlyWithContent; render(); };
     app.querySelectorAll('[data-item]').forEach(el => {
       el.onclick = () => showTeaching(book.name, el.dataset.item);
     });
@@ -764,12 +817,16 @@ export function showTeaching(section, item, titleFilter = null) {
   const found = titleFilter ? allFound.filter(t => t.title === titleFilter) : allFound;
 
   found.forEach(t => sendEngagement('view', t));
-  markRead(section, item);
-  activeReadingKey = `divreiTorahRead:${section}:${item}:${titleFilter || 'all'}`;
-  const savedScroll = Number(storageGet(activeReadingKey, '0')) || 0;
-  storageSet('divreiTorahLastReading', JSON.stringify({
-    section, item, title: found[0]?.title || titleFilter || item, titleFilter, scroll: savedScroll,
-  }));
+  if (found.length) {
+    markRead(section, item);
+    activeReadingKey = `divreiTorahRead:${section}:${item}:${titleFilter || 'all'}`;
+    const savedScroll = Number(storageGet(activeReadingKey, '0')) || 0;
+    storageSet('divreiTorahLastReading', JSON.stringify({
+      section, item, title: found[0].title, titleFilter, scroll: savedScroll,
+    }));
+  } else {
+    activeReadingKey = null;
+  }
 
   if (found.length === 1) {
     history.replaceState(history.state, '', articleUrl(section, item, found[0].title));
@@ -804,7 +861,7 @@ export function showTeaching(section, item, titleFilter = null) {
       </div>
     </div>
 
-    ${titleFilter && allFound.length > 1 ? `
+    ${titleFilter && allFound.length ? `
       <div class="all-teachings-banner">
         <span>מוצג דבר תורה אחד מתוך ${allFound.length} בפרשת ${esc(item)}</span>
         <button type="button" id="showAllInParsha">הצגת כל דברי התורה בפרשה</button>
@@ -934,13 +991,15 @@ export function showTeaching(section, item, titleFilter = null) {
             ` : ''}
           </article>
         `;
-      }).join('') : `<div class="empty-state">עדיין לא נוספו דברי תורה עבור ${esc(item)}.</div>`}
+      }).join('') : allFound.length
+        ? `<div class="empty-state">לא נמצא דבר התורה המבוקש ב${esc(item)}. אפשר להציג את כל דברי התורה שכבר עלו כאן.</div>`
+        : emptyTeachingState(section, item)}
     </section>
 
     ${(prev || next) ? `
       <nav class="parsha-nav" aria-label="מעבר בין פרשות">
-        ${prev ? `<button type="button" class="parsha-nav-btn" data-jump-s="${esc(prev.section)}" data-jump-i="${esc(prev.item)}"><small>הפרשה הקודמת</small><strong>→ ${esc(prev.item)}</strong></button>` : '<span></span>'}
-        ${next ? `<button type="button" class="parsha-nav-btn next" data-jump-s="${esc(next.section)}" data-jump-i="${esc(next.item)}"><small>הפרשה הבאה</small><strong>${esc(next.item)} ←</strong></button>` : ''}
+        ${prev ? `<button type="button" class="parsha-nav-btn" data-jump-s="${esc(prev.section)}" data-jump-i="${esc(prev.item)}"><small>הפרשה הקודמת${teachingCount(prev.section, prev.item) ? '' : ' · בקרוב'}</small><strong>→ ${esc(prev.item)}</strong></button>` : '<span></span>'}
+        ${next ? `<button type="button" class="parsha-nav-btn next" data-jump-s="${esc(next.section)}" data-jump-i="${esc(next.item)}"><small>הפרשה הבאה${teachingCount(next.section, next.item) ? '' : ' · בקרוב'}</small><strong>${esc(next.item)} ←</strong></button>` : ''}
       </nav>
     ` : ''}
 
@@ -970,6 +1029,9 @@ export function showTeaching(section, item, titleFilter = null) {
   });
   document.getElementById('printShabbatBtn')?.addEventListener('click', printShabbatBulletin);
   document.getElementById('showAllInParsha')?.addEventListener('click', () => showTeaching(section, item, null));
+  app.querySelectorAll('[data-empty-s]').forEach(b => {
+    b.onclick = () => showTeaching(b.dataset.emptyS, b.dataset.emptyI);
+  });
 
   app.querySelectorAll('[data-tag-click]').forEach(b => {
     b.onclick = () => showTopics(b.dataset.tagClick);
