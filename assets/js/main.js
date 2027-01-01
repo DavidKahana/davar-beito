@@ -379,8 +379,8 @@ export function home() {
       </div>
       <div class="closing-actions">
         ${siteSettings.whatsappGroupUrl
-          ? `<a class="btn-outline" href="${esc(siteSettings.whatsappGroupUrl)}" target="_blank" rel="noopener noreferrer">קבוצת וואטסאפ שבועית ←</a>`
-          : `<button type="button" class="btn-outline" id="whatsappSoonBtn">קבוצת וואטסאפ שבועית</button>`}
+          ? `<a class="btn-outline" href="${esc(siteSettings.whatsappGroupUrl)}" target="_blank" rel="noopener noreferrer">ערוץ הוואטסאפ — דברי תורה לשבתות וחגים ←</a>`
+          : `<button type="button" class="btn-outline" id="whatsappSoonBtn">ערוץ הוואטסאפ — דברי תורה לשבתות וחגים</button>`}
         <button class="support-donate" type="button" data-donation-open aria-haspopup="dialog">תמיכה בלימוד</button>
       </div>
     </section>
@@ -401,7 +401,7 @@ export function home() {
   document.getElementById('tileScholars')?.addEventListener('click', () => { location.hash = '#scholars'; });
   document.getElementById('tileTopics')?.addEventListener('click', () => { location.hash = '#topics'; });
   document.getElementById('whatsappSoonBtn')?.addEventListener('click', () => {
-    showToast('אפשר להדביק את קישור קבוצת הוואטסאפ באזור הניהול ← קהילה ואודות');
+    showToast('אפשר להדביק את קישור ערוץ הוואטסאפ באזור הניהול ← קהילה ואודות');
   });
 
   document.getElementById('resumeBtn')?.addEventListener('click', () => {

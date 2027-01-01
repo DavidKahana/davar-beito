@@ -3,12 +3,14 @@ import { hebrewNumberValue, normalizeSearchText } from './hebrew.js';
 export const siteDatabase = window.SITE_DATABASE || { version: 1, teachings: [], audio: [], events: [], scholars: {}, settings: {} };
 export const specialEvents = [...(siteDatabase.events || [])];
 export const scholarProfiles = siteDatabase.scholars || {};
+export const WHATSAPP_CHANNEL_URL = 'https://whatsapp.com/channel/0029Va9U4rNDZ4LZgnAvbX20';
 export const siteSettings = {
-  whatsappGroupUrl: '',
+  whatsappGroupUrl: WHATSAPP_CHANNEL_URL,
   aboutTitle: 'על המיזם — דָּבָר בְּעִתּוֹ',
   aboutText: '״דבר בעתו״ נולד מתוך רצון להנגיש דברי תורה קצרים, בהירים ומעמיקים לפרשות השבוע, לחגים ולמעגל השנה — לשולחן השבת, לנסיעה וללימוד יומי רגוע.',
   ...(siteDatabase.settings || {}),
 };
+if (!siteSettings.whatsappGroupUrl) siteSettings.whatsappGroupUrl = WHATSAPP_CHANNEL_URL;
 
 export const books = [
   { name: 'בראשית', items: ['בראשית', 'נח', 'לך לך', 'וירא', 'חיי שרה', 'תולדות', 'ויצא', 'וישלח', 'וישב', 'מקץ', 'ויגש', 'ויחי'] },
