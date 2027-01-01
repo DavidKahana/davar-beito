@@ -279,6 +279,10 @@ a {
   animation: fadeUp 0.42s ease both;
 }
 
+.hero-card > * {
+  min-width: 0;
+}
+
 .hero-ornament {
   display: inline-flex;
   align-items: center;
@@ -2910,10 +2914,11 @@ mark {
   padding: 0;
   color: inherit;
   text-align: right;
-  display: inline-flex;
+  display: flex;
   align-items: center;
   gap: 8px;
   min-width: 0;
+  width: 100%;
 }
 
 .audio-dock-title-btn:hover .audio-dock-title {
@@ -2926,6 +2931,8 @@ mark {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  min-width: 0;
+  flex: 1;
 }
 
 .audio-dock-scrub {
@@ -2937,6 +2944,7 @@ mark {
 
 .audio-dock-scrub input[type="range"] {
   flex: 1;
+  min-width: 0;
   accent-color: #e4cfa2;
   cursor: pointer;
 }
@@ -3369,8 +3377,31 @@ dialog::backdrop {
     bottom: calc(var(--mobile-nav-h) + 10px);
     right: 10px;
     left: 10px;
-    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    row-gap: 8px;
     padding: 10px 12px;
+  }
+
+  .audio-dock-track {
+    grid-column: 1 / -1;
+    order: -1;
+  }
+
+  .hero-card {
+    padding: 24px 20px;
+  }
+
+  .search-box-wrap {
+    padding: 10px;
+  }
+
+  .search-form input {
+    font-size: 13.5px;
+  }
+
+  .search-submit {
+    padding: 0 12px;
   }
 
   .to-top {
