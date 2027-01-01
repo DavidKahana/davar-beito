@@ -4676,3 +4676,154 @@ dialog::backdrop {
     transition: none !important;
   }
 }
+
+/* ============================================================
+   Mobile polish: calmer topbar + kids page (screen only)
+   ============================================================ */
+@media screen and (max-width: 720px) {
+  /* --- Topbar: quieter, brand leads, donate no longer dominates --- */
+  .topbar {
+    height: calc(60px + env(safe-area-inset-top, 0px));
+    padding: env(safe-area-inset-top, 0px) 14px 0;
+    background: var(--bg-top);
+    border-bottom: 1px solid var(--border-strong);
+    box-shadow: none;
+  }
+  .brand { font-size: 21px; }
+  .brand-mark {
+    width: 38px; height: 38px;
+    border: 1.5px solid var(--gold);
+    box-shadow: 0 2px 8px rgba(27, 34, 28, 0.18);
+  }
+  .top-utils { gap: 6px; }
+  .icon-btn {
+    width: 42px; height: 42px;
+    background: transparent;
+    border-color: transparent;
+  }
+  .install-app {
+    min-height: 42px;
+    padding: 0 10px;
+    background: transparent;
+    border-color: transparent;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .top-donate {
+    min-height: 42px;
+    padding: 0 16px;
+    background: var(--gold-soft);
+    border: 1.5px solid var(--gold);
+    color: var(--accent);
+    font-size: 14px;
+  }
+
+  /* --- Kids hero: shorter, warmer, pills share the row --- */
+  .kids-hero {
+    padding: 24px 20px 20px;
+    margin-bottom: 16px;
+    border-radius: 24px;
+    border: 1px solid rgba(232, 201, 138, 0.35);
+    gap: 16px;
+  }
+  .kids-kicker { font-size: 13px; margin-bottom: 6px; }
+  .kids-hero h1 { font-size: 34px; margin-bottom: 8px; }
+  .kids-hero p { font-size: 15px; line-height: 1.6; }
+  .kids-hero-pills { width: 100%; gap: 8px; }
+  .kids-pill {
+    flex: 1;
+    text-align: center;
+    padding: 9px 8px;
+    font-size: 13.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  /* --- Episode card --- */
+  .kids-episode-card {
+    padding: 22px 16px 20px;
+    margin-bottom: 24px;
+    border-radius: 24px;
+  }
+  .kids-episode-head { margin-bottom: 16px; gap: 14px; }
+  .kids-episode-head h2 { font-size: 27px; line-height: 1.25; }
+  .kids-episode-sub { font-size: 15px; line-height: 1.6; }
+  .kids-head-actions { width: 100%; gap: 8px; }
+  .kids-voice-badge,
+  .kids-print-btn {
+    flex: 1;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 10px;
+    font-size: 13.5px;
+    white-space: nowrap;
+  }
+
+  /* --- Cinema player: taller stage, compact play pill --- */
+  .kids-cinema { border-radius: 18px; }
+  .kids-stage { aspect-ratio: 4 / 3; }
+  .kids-stage-top { top: 10px; right: 10px; left: 10px; }
+  .kids-scene-title {
+    max-width: 58%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 13.5px;
+  }
+  .kids-scene-counter { font-size: 12.5px; white-space: nowrap; }
+  .kids-center-play {
+    top: 50%;
+    padding: 8px 20px 8px 14px;
+    gap: 10px;
+    max-width: calc(100% - 32px);
+  }
+  .kids-center-play span { width: 44px; height: 44px; font-size: 17px; flex-shrink: 0; }
+  .kids-center-play small { font-size: 16px; white-space: nowrap; }
+  .kids-subtitle-bar { padding: 12px 16px; }
+  .kids-subtitle-bar p { font-size: 17px; line-height: 1.6; }
+
+  .kids-controls { padding: 14px 12px 16px; gap: 12px; }
+  .kids-controls-row { gap: 8px; }
+  .kids-ctrl-btn { min-height: 44px; padding: 8px 14px; font-size: 13.5px; }
+  .kids-ctrl-btn.play { width: 48px; height: 48px; font-size: 16px; }
+  .kids-timeline { flex-basis: 100%; order: 3; min-width: 0; }
+  .kids-progress-track { height: 9px; }
+  .kids-scene-strip { gap: 8px; }
+  .kids-thumb { min-height: 52px; padding: 6px; }
+  .kids-thumb img { width: 56px; height: 40px; border-radius: 8px; }
+  .kids-thumb span { font-size: 12.5px; white-space: normal; line-height: 1.35; }
+
+  /* --- Takeaway, quiz, library --- */
+  .kids-takeaway { margin-top: 18px; padding: 18px; border-radius: 18px; }
+  .kids-takeaway p { font-size: 18px; }
+  .kids-quiz { margin-top: 22px; padding-top: 20px; }
+  .kids-q-card { padding: 16px; border-radius: 18px; }
+  .kids-q-opt { min-height: 48px; padding: 12px 14px; font-size: 15px; }
+  .kids-parsha-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .kids-parsha-chip { padding: 14px; min-height: 76px; justify-content: center; }
+  .kids-parsha-chip strong { font-size: 17px; }
+  .kids-book-head h3 { font-size: 21px; }
+}
+
+@media screen and (max-width: 720px) {
+  .kids-library-section .section-head-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .kids-library-section .section-head h2 { font-size: 26px; white-space: nowrap; }
+  .kids-library-section .section-head span { font-size: 14px; line-height: 1.55; }
+  .kids-controls-row { justify-content: space-between; }
+  .kids-thumb { height: 64px; }
+  .kids-thumb span {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+@media screen and (max-width: 720px) {
+  .kids-library-section .section-head span { border-right: 0; padding-right: 0; }
+}
