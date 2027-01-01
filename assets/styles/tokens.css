@@ -10,7 +10,7 @@
   --surface-hover: #f5f0e5;
   --ink: #1b221c;
   --ink-body: #2b312c;
-  --muted: #696f65;
+  --muted: #5d645c;
   --border: rgba(166, 145, 110, 0.24);
   --border-strong: rgba(145, 124, 88, 0.42);
 
@@ -39,12 +39,12 @@
 
   --radius-sm: 8px;
   --radius-md: 14px;
-  --radius-lg: 20px;
+  --radius-lg: 24px;
   --radius-pill: 999px;
 
   --reading-size: 20px;
   --reading-leading: 1.95;
-  --wrap-max: 1160px;
+  --wrap-max: 1200px;
   --topbar-h: 72px;
   --mobile-nav-h: 64px;
 }
