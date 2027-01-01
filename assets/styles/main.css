@@ -2415,22 +2415,28 @@ mark {
   color: var(--muted);
 }
 
-/* Reading Tools Bar */
+/* Reading Tools Bar — centered capsule, never leaning to one side */
 .reading-tools {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   flex-wrap: wrap;
-  gap: 8px;
-  padding: 10px 0;
-  margin: 14px 0 22px;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
+  gap: 6px 8px;
+  width: fit-content;
+  max-width: 100%;
+  padding: 8px 14px;
+  margin: 16px auto 22px;
+  border: 1px solid color-mix(in srgb, var(--gold) 38%, var(--border));
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface) 88%, var(--bg-top));
+  box-shadow: 0 12px 28px -20px rgba(27, 34, 28, .45);
 }
 
 .tool-group {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
   gap: 4px;
 }
 
@@ -2438,10 +2444,10 @@ mark {
   border: 1px solid transparent;
   background: transparent;
   color: var(--ink);
-  min-width: 36px;
-  height: 36px;
+  min-width: 40px;
+  height: 40px;
   padding: 0 9px;
-  border-radius: var(--radius-sm);
+  border-radius: 999px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -5003,4 +5009,19 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .book-card, .item-card, .glossary-card, .topic-collection-card, .explore-tile, .audio-episode-card { transition: none; }
   .book-card:hover, .item-card:hover, .glossary-card:hover, .topic-collection-card:hover, .explore-tile:hover, .audio-episode-card:hover { transform: none; }
+}
+
+/* Bottom-nav label + centered reading toolbar on phones */
+.mobile-nav button span { white-space: nowrap; }
+@media screen and (max-width: 720px) {
+  .reading-tools {
+    width: fit-content;
+    max-width: calc(100% - 8px);
+    margin-inline: auto;
+    padding: 8px 10px;
+    border-radius: 28px;
+    row-gap: 4px;
+  }
+  .tool-sep { display: none; }
+  .tool-btn { min-width: 42px; height: 42px; }
 }
