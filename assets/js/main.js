@@ -1603,6 +1603,7 @@ document.querySelectorAll('[data-mobile-nav]').forEach(btn => {
     const target = btn.dataset.mobileNav;
     if (target === 'home') { location.hash = ''; home(); }
     else if (target === 'audio') { if (location.hash !== '#audio') location.hash = '#audio'; else showAudioLibrary(); }
+    else if (target === 'kids') { if (location.hash !== '#kids') location.hash = '#kids'; else showKids(); }
     else if (target === 'scholars') { if (location.hash !== '#scholars') location.hash = '#scholars'; else showScholarsGlossary(); }
     else if (target === 'favorites') { if (location.hash !== '#favorites') location.hash = '#favorites'; else showFavorites(); }
     else if (target === 'weekly') {
