@@ -84,14 +84,14 @@ export function renderAdminView(app, { home, showTeaching, showToast }) {
       <!-- Community & About Settings Panel -->
       <details class="admin-collapsible" id="communityPanel" data-panel="community" ${panelState.community ? 'open' : ''}>
         <summary>
-          <span><strong>הגדרות קהילה, וואטסאפ ואודות</strong><small>קישור להצטרפות לקבוצת וואטסאפ וטקסט ״על המיזם״ בדף הבית</small></span>
+          <span><strong>הגדרות קהילה, וואטסאפ ואודות</strong><small>קישור לערוץ הוואטסאפ וטקסט ״על המיזם״ בדף הבית</small></span>
           <span>⌄</span>
         </summary>
         <div class="admin-panel-body">
           <form id="communitySettingsForm" class="admin-form">
             <div class="admin-form-grid">
-              <label class="admin-field-wide">קישור להצטרפות לקבוצת הוואטסאפ (רשות)
-                <input id="settingWhatsappUrl" type="url" value="${esc(siteSettings.whatsappGroupUrl || '')}" placeholder="https://chat.whatsapp.com/...">
+              <label class="admin-field-wide">קישור לערוץ הוואטסאפ (רשות)
+                <input id="settingWhatsappUrl" type="url" value="${esc(siteSettings.whatsappGroupUrl || '')}" placeholder="https://whatsapp.com/channel/0029Va9U4rNDZ4LZgnAvbX20">
               </label>
               <label class="admin-field-wide">כותרת ״אודות״ בדף הבית
                 <input id="settingAboutTitle" maxlength="100" value="${esc(siteSettings.aboutTitle || '')}">
