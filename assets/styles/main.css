@@ -2215,7 +2215,7 @@ mark {
 /* Podcast Page */
 .podcast-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: auto auto;
   align-items: center;
   gap: 28px;
   padding: 34px 38px;
@@ -3330,7 +3330,7 @@ dialog::backdrop {
   .topbar {
     height: calc(64px + env(safe-area-inset-top, 0px));
     padding: env(safe-area-inset-top, 0px) 12px 0;
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: auto auto;
     gap: 8px;
     box-shadow: var(--shadow-sm);
   }
@@ -5078,4 +5078,76 @@ body {
   .empty-teaching-state { padding: 36px 18px; }
   .empty-teaching-actions { display: grid; grid-template-columns: 1fr; }
   .empty-teaching-actions .btn-outline { width: 100%; justify-content: center; }
+}
+
+/* Compact mobile audio player: clear controls, sits above bottom nav */
+@media screen and (max-width: 720px) {
+  body.has-audio-bar {
+    padding-bottom: calc(218px + env(safe-area-inset-bottom, 0px));
+  }
+  .audio-dock {
+    left: 10px;
+    right: 10px;
+    bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+    padding: 10px 12px 12px;
+    border-radius: 20px;
+    grid-template-columns: auto auto;
+    grid-template-areas:
+      "track track"
+      "main secondary";
+    justify-content: space-between;
+    row-gap: 6px;
+    column-gap: 8px;
+  }
+  .audio-dock-track {
+    grid-area: track;
+    grid-column: auto;
+    order: 0;
+    gap: 3px;
+  }
+  .audio-dock-controls:first-child {
+    grid-area: main;
+    justify-self: center;
+  }
+  .audio-dock-controls:last-child {
+    grid-area: secondary;
+    justify-self: end;
+  }
+  .audio-dock-controls { gap: 4px; }
+  .audio-dock .dock-btn {
+    height: 38px;
+    min-width: 38px;
+    padding: 0 6px;
+    font-size: 11.5px;
+    flex: 0 0 auto;
+  }
+  .audio-dock .dock-btn.play {
+    width: 46px;
+    height: 46px;
+    font-size: 15px;
+  }
+  .audio-dock-controls:last-child .dock-btn {
+    min-width: 34px;
+    height: 38px;
+    padding: 0 5px;
+  }
+  .audio-dock-title { font-size: 13px; line-height: 1.35; }
+  .audio-dock-scrub { gap: 6px; }
+  .audio-dock-scrub input[type="range"] {
+    height: 20px;
+    margin: 0;
+  }
+  .audio-dock-time {
+    min-width: 32px;
+    font-size: 10.5px;
+  }
+  body.has-audio-bar .to-top {
+    bottom: calc(222px + env(safe-area-inset-bottom, 0px));
+  }
+}
+@media screen and (max-width: 360px) {
+  .audio-dock { padding-inline: 10px; column-gap: 6px; }
+  .audio-dock .dock-btn { min-width: 36px; height: 36px; padding: 0 5px; }
+  .audio-dock .dock-btn.play { width: 44px; height: 44px; }
+  .audio-dock-controls:last-child .dock-btn { min-width: 32px; }
 }
