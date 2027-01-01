@@ -17,7 +17,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'יוֹם רִאשׁוֹן — וַיְהִי אוֹר!',
         image: './assets/images/kids/bereshit-1.jpg',
-        audio: './audio/kids/bereshit-1.wav',
+        audio: './audio/kids/bereshit-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'בְּרֵאשִׁית לֹא הָיָה כְּלוּם — רַק חֹשֶׁךְ גָּדוֹל וְשֶׁקֶט. וְאָז אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא: ״יְהִי אוֹר!״ — וּבְרֶגַע אֶחָד הֵאִיר אוֹר זָהוֹב וְנִפְלָא אֶת הָעוֹלָם כֻּלּוֹ.',
@@ -25,7 +25,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'יָם, עֵצִים, שֶׁמֶשׁ וְכוֹכָבִים',
         image: './assets/images/kids/bereshit-2.jpg',
-        audio: './audio/kids/bereshit-2.wav',
+        audio: './audio/kids/bereshit-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'ה׳ הִבְדִּיל בֵּין הַשָּׁמַיִם לַיָּם, הִצְמִיחַ עֲצֵי פְּרִי מְתוּקִים וּפְרָחִים צִבְעוֹנִיִּים, וְתָלָה בַּשָּׁמַיִם אֶת הַשֶּׁמֶשׁ הַחַמָּה לַיּוֹם וְאֶת הַיָּרֵחַ וְהַכּוֹכָבִים לַלַּיְלָה.',
@@ -33,7 +33,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'צִפּוֹרִים, חַיּוֹת וְאָדָם הָרִאשׁוֹן',
         image: './assets/images/kids/bereshit-3.jpg',
-        audio: './audio/kids/bereshit-3.wav',
+        audio: './audio/kids/bereshit-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'הַשָּׁמַיִם הִתְמַלְּאוּ בְּצִפּוֹרִים שָׁרוֹת וְהָאָרֶץ בְּאַרְיוֹת, אַיָּלוֹת וְחַיּוֹת רַבּוֹת. וּבַיּוֹם הַשִּׁשִּׁי בָּרָא ה׳ אֶת אָדָם וְחַוָּה, כְּדֵי שֶׁיִּשְׁמְרוּ עַל הָעוֹלָם הַיָּפֶה וְיַעֲשׂוּ בּוֹ טוֹב.',
@@ -41,7 +41,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'יוֹם הַשְּׁבִיעִי — שַׁבָּת שָׁלוֹם!',
         image: './assets/images/kids/bereshit-4.jpg',
-        audio: './audio/kids/bereshit-4.wav',
+        audio: './audio/kids/bereshit-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'בַּיּוֹם הַשְּׁבִיעִי שָׁבַת ה׳ מִכָּל מְלַאכְתּוֹ וּבֵרַךְ אֶת יוֹם הַשַּׁבָּת. זֹאת הַמַּתָּנָה הַנִּפְלָאָה שֶׁלָּנוּ בְּכָל שָׁבוּעַ: לַעֲצֹר, לָנוּחַ, לָשִׁיר יַחַד וְלוֹמַר תּוֹדָה עַל הָעוֹלָם הַנִּפְלָא.',
@@ -83,7 +83,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'נֹחַ בּוֹנֶה אֶת הַתֵּבָה',
         image: './assets/images/kids/noach-1.jpg',
-        audio: './audio/kids/noach-1.wav',
+        audio: './audio/kids/noach-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'נֹחַ הָיָה אִישׁ צַדִּיק וְטוֹב לֵב. הַקָּדוֹשׁ בָּרוּךְ הוּא בִּקֵּשׁ מִמֶּנּוּ לִבְנוֹת תֵּבַת עֵץ עֲנָקִית וַחֲזָקָה עִם שָׁלֹשׁ קוֹמוֹת, שֶׁתִּשְׁמֹר עַל מִשְׁפַּחְתּוֹ וְעַל הַחַיּוֹת בִּזְמַן הַמַּבּוּל.',
@@ -91,7 +91,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'שְׁנַיִם שְׁנַיִם בָּאוּ אֶל הַתֵּבָה',
         image: './assets/images/kids/noach-2.jpg',
-        audio: './audio/kids/noach-2.wav',
+        audio: './audio/kids/noach-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'לִפְנֵי שֶׁהֵחֵל הַגֶּשֶׁם הַגָּדוֹל, קָרָה פֶּלֶא נִפְלָא: מִכָּל מִין שֶׁל חַיָּה וְצִפּוֹר הִגִּיעוּ בְּשֶׁקֶט וּבְשָׁלוֹם שְׁנַיִם שְׁנַיִם — פִּילִים, אַיָּלוֹת, אַרְנָבוֹת וְצִפּוֹרִים — וְנִכְנְסוּ יַחַד אֶל תּוֹךְ הַתֵּבָה.',
@@ -99,7 +99,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הַיּוֹנָה וַעֲלֵה הַזַּיִת',
         image: './assets/images/kids/noach-3.jpg',
-        audio: './audio/kids/noach-3.wav',
+        audio: './audio/kids/noach-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'אַחֲרֵי שֶׁפָּסַק הַגֶּשֶׁם, פָּתַח נֹחַ אֶת חַלּוֹן הַתֵּבָה וְשָׁלַח יוֹנָה לְבָנָה. לְעֵת עֶרֶב חָזְרָה הַיּוֹנָה וּבְפִיהָ עֲלֵה זַיִת טָרִי וְיָרֹק — סִימָן נִפְלָא שֶׁהַיַּבָּשָׁה כְּבָר מִתְגַּלָּה!',
@@ -107,7 +107,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הַקֶּשֶׁת בֶּעָנָן — בְּרִית שֶׁל שָׁלוֹם',
         image: './assets/images/kids/noach-4.jpg',
-        audio: './audio/kids/noach-4.wav',
+        audio: './audio/kids/noach-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'כְּשֶׁיָּצְאוּ מִן הַתֵּבָה אֶל הָעוֹלָם הֶחָדָשׁ וְהַיָּרֹק, הֶרְאָה ה׳ לְנֹחַ קֶשֶׁת צִבְעוֹנִית וּמְאִירָה בַּשָּׁמַיִם — אוֹת שֶׁל בְּרִית וְשָׁלוֹם שֶׁלְּעוֹלָם לֹא יִהְיֶה עוֹד מַבּוּל עַל הָאָרֶץ.',
@@ -149,7 +149,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: '״לֶךְ לְךָ״ — הַיְּצִיאָה אֶל אֶרֶץ יִשְׂרָאֵל',
         image: './assets/images/kids/lech-1.jpg',
-        audio: './audio/kids/lech-lecha-1.wav',
+        audio: './audio/kids/lech-lecha-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'הַקָּדוֹשׁ בָּרוּךְ הוּא קָרָא לְאַבְרָהָם וְאָמַר לוֹ: ״לֶךְ לְךָ מֵאַרְצְךָ אֶל הָאָרֶץ אֲשֶׁר אַרְאֶךָּ״. בֶּאֱמוּנָה גְּדוֹלָה וּבְשִׂמְחָה יָצְאוּ אַבְרָהָם וְשָׂרָה אֶל הַמַּסָּע הַמְּיֻחָד לְאֶרֶץ יִשְׂרָאֵל.',
@@ -157,7 +157,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הָאוֹהֶל הַפָּתוּחַ לְכָל אוֹרֵחַ',
         image: './assets/images/kids/lech-2.jpg',
-        audio: './audio/kids/lech-lecha-2.wav',
+        audio: './audio/kids/lech-lecha-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'בְּכָל מָקוֹם שֶׁהִגִּיעוּ אֵלָיו הֵקִימוּ אַבְרָהָם וְשָׂרָה אוֹהֶל פָּתוּחַ וּמַזְמִין. כָּל עוֹבֵר אֹרַח הִתְקַבֵּל בְּחִיּוּךְ, בְּמַיִם צוֹנְנִים וּבְאֲרוּחָה חַמָּה — וְלָמַד לוֹמַר תּוֹדָה לַקָּדוֹשׁ בָּרוּךְ הוּא.',
@@ -165,7 +165,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: '״הַבֶּט נָא הַשָּׁמַיְמָה וּסְפֹר הַכּוֹכָבִים״',
         image: './assets/images/kids/lech-3.jpg',
-        audio: './audio/kids/lech-lecha-3.wav',
+        audio: './audio/kids/lech-lecha-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'בְּלַיְלָה שָׁקֵט וּבָהִיר הֶרְאָה ה׳ לְאַבְרָהָם אֶת הַשָּׁמַיִם הַמְּלֵאִים בְּאַלְפֵי כּוֹכָבִים מְנַצְנְצִים וְהִבְטִיחַ לוֹ: כָּךְ יִהְיֶה עַם יִשְׂרָאֵל — גָּדוֹל, מֵאִיר וּמְבֹרָךְ לְדוֹרוֹת!',
@@ -173,7 +173,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'בּוֹחֲרִים בְּשָׁלוֹם וּבְוִתּוּר',
         image: './assets/images/kids/lech-4.jpg',
-        audio: './audio/kids/lech-lecha-4.wav',
+        audio: './audio/kids/lech-lecha-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'כְּשֶׁהָיָה וִכּוּחַ בֵּין רוֹעֵי אַבְרָהָם לְרוֹעֵי לוֹט אֲחִינוֹ, אָמַר אַבְרָהָם בְּטוּב לֵב: ״אַל נָא תְהִי מְרִיבָה בֵּינִי וּבֵינֶךָ, כִּי אֲנָשִׁים אַחִים אֲנָחְנוּ!״ — וְנָתַן לְלוֹט לִבְחֹר רִאשׁוֹן כְּדֵי לִשְׁמֹר עַל הַשָּׁלוֹם.',
@@ -215,7 +215,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הַכְנָסַת אוֹרְחִים בְּחֹם הַיּוֹם',
         image: './assets/images/kids/vayera-1.jpg',
-        audio: './audio/kids/vayera-1.wav',
+        audio: './audio/kids/vayera-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'בְּאֶמְצַע יוֹם חַם מְאוֹד יָשַׁב אַבְרָהָם אָבִינוּ בְּפֶתַח הָאוֹהֶל וְחִכָּה לְאוֹרְחִים. כְּשֶׁרָאָה שְׁלוֹשָׁה אֲנָשִׁים בַּדֶּרֶךְ, הוּא רָץ לִקְרָאתָם בְּשִׂמְחָה וְהֵכִין לָהֶם מַיִם צוֹנְנִים, לֶחֶם טָרִי, חֶמְאָה וּבָקָר.',
@@ -223,7 +223,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'שִׂמְחַת לֵדַת יִצְחָק',
         image: './assets/images/kids/vayera-2.jpg',
-        audio: './audio/kids/vayera-2.wav',
+        audio: './audio/kids/vayera-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'הָאוֹרְחִים הָיוּ מַלְאָכִים שֶׁבִּשְּׂרוּ לְאַבְרָהָם וְשָׂרָה בְּשׂוֹרָה נִפְלָאָה! כְּעֵת חַיָּה נוֹלַד לָהֶם תִּינוֹק מָתוֹק — וְהֵם קָרְאוּ לוֹ יִצְחָק, כִּי שִׂמְחָה וּצְחוֹק מִלְּאוּ אֶת הַבַּיִת כֻּלּוֹ.',
@@ -231,7 +231,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'בְּאֵר הַמַּיִם בַּמִּדְבָּר',
         image: './assets/images/kids/vayera-3.jpg',
-        audio: './audio/kids/vayera-3.wav',
+        audio: './audio/kids/vayera-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'כְּשֶׁיִּשְׁמָעֵאל הָיָה צָמֵא בַּמִּדְבָּר וְנִגְמְרוּ הַמַּיִם, שָׁמַע הַקָּדוֹשׁ בָּרוּךְ הוּא אֶת תְּפִלָּתוֹ וּפָתַח לָהֶם בְּאֵר שֶׁל מַיִם טוֹבִים וּצְלוּלִים — כְּדֵי לְלַמֵּד אוֹתָנוּ שֶׁה׳ שׁוֹמֵעַ תָּמִיד כָּל תְּפִלָּה.',
@@ -239,7 +239,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הַר הַמּוֹרִיָּה וְהָאַיִל בַּסְּבַךְ',
         image: './assets/images/kids/vayera-4.jpg',
-        audio: './audio/kids/vayera-4.wav',
+        audio: './audio/kids/vayera-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'בְּהַר הַמּוֹרִיָּה הֶרְאָה אַבְרָהָם אֶת הָאֱמוּנָה הַגְּדוֹלָה שֶׁלּוֹ בַּה׳. וְכַאֲשֶׁר בֵּרַךְ ה׳ אֶת אַבְרָהָם וְאֶת יִצְחָק, עָמַד שָׁם אַיִל לָבָן וּשְׁלֵם — וּבְאוֹתוֹ מָקוֹם נִבְנָה לְיָמִים בֵּית הַמִּקְדָּשׁ בִּירוּשָׁלַיִם!',
@@ -281,7 +281,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'מְעָרַת הַמַּכְפֵּלָה בְּחֶבְרוֹן',
         image: './assets/images/kids/chayei-sara-1.jpg',
-        audio: './audio/kids/chayei-sara-1.wav',
+        audio: './audio/kids/chayei-sara-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'בְּפָרָשַׁת חַיֵּי שָׂרָה קָנָה אַבְרָהָם אָבִינוּ אֶת מְעָרַת הַמַּכְפֵּלָה בְּחֶבְרוֹן בְּכֶסֶף מָלֵא. שָׁם נִקְבְּרוּ שָׂרָה, אַבְרָהָם וְהָאָבוֹת וְהָאִמָּהוֹת שֶׁל עַם יִשְׂרָאֵל — מָקוֹם יָקָר וְקָדוֹשׁ עַד הַיּוֹם.',
@@ -289,7 +289,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הַחֶסֶד שֶׁל רִבְקָה עַל הַבְּאֵר',
         image: './assets/images/kids/chayei-sara-2.jpg',
-        audio: './audio/kids/chayei-sara-2.wav',
+        audio: './audio/kids/chayei-sara-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'אַבְרָהָם שָׁלַח אֶת אֱלִיעֶזֶר לְחַפֵּשׂ כַּלָּה טוֹבַת לֵב לְיִצְחָק. עַל יַד הַבְּאֵר אָמְרָה לוֹ רִבְקָה בְּחִיּוּךְ: ״שְׁתֵה אֲדֹנִי, וְגַם לִגְמַלֶּיךָ אֶשְׁאָב!״ — וְשָׁאֲבָה מַיִם בְּמֶרֶץ לְכָל עֲשֶׂרֶת הַגְּמַלִּים.',
@@ -297,7 +297,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'מַתְּנוֹת הַזָּהָב וְהַתּוֹדָה לַה׳',
         image: './assets/images/kids/chayei-sara-3.jpg',
-        audio: './audio/kids/chayei-sara-3.wav',
+        audio: './audio/kids/chayei-sara-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'אֱלִיעֶזֶר הֵבִין מִיָּד שֶׁה׳ הִצְלִיחַ אֶת דַּרְכּוֹ. הוּא הוֹדָה לַה׳ וְנָתַן לְרִבְקָה נֶזֶם זָהָב וּשְׁנֵי צְמִידִים נוֹצְצִים, וּמִשְׁפַּחְתָּהּ שָׂמְחָה לִשְׁלֹחַ אוֹתָהּ לְבֵית אַבְרָהָם וְיִצְחָק.',
@@ -305,7 +305,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הַבְּרָכָה חוֹזֶרֶת לָאוֹהֶל שֶׁל שָׂרָה',
         image: './assets/images/kids/chayei-sara-4.jpg',
-        audio: './audio/kids/chayei-sara-4.wav',
+        audio: './audio/kids/chayei-sara-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'כְּשֶׁנִּכְנְסָה רִבְקָה אֶל אֹהֶל שָׂרָה אִמֵּנוּ, חָזְרוּ שָׁלוֹשׁ בְּרָכוֹת נִפְלָאוֹת: נֵר הַשַּׁבָּת דָּלַק מֵעֶרֶב שַׁבָּת לְעֶרֶב שַׁבָּת, בְּרָכָה שָׁרְתָה בַּחַלּוֹת, וְעָנָן שֶׁל שְׁכִינָה הִגֵּן עַל הָאוֹהֶל.',
@@ -347,7 +347,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'יַעֲקֹב בָּאֹהֶל — אִישׁ תָּם וְשָׁקֵט',
         image: './assets/images/kids/toldot-2.jpg',
-        audio: './audio/kids/toldot-1.wav',
+        audio: './audio/kids/toldot-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'לְיִצְחָק וְרִבְקָה נוֹלְדוּ תְּאוֹמִים: יַעֲקֹב וְעֵשָׂו. עֵשָׂו אָהַב לָרוּץ בַּשָּׂדֶה וְלָצוּד, וְאִלּוּ יַעֲקֹב הָיָה ״אִישׁ תָּם יֹשֵׁב אֹהָלִים״ — אָהַב לִלְמֹד תּוֹרָה וּלְעַמֵּק בְּחָכְמָה.',
@@ -355,7 +355,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'מֵאָה שְׁעָרִים — בְּרָכָה שֶׁל פִּי מֵאָה!',
         image: './assets/images/kids/toldot-1.jpg',
-        audio: './audio/kids/toldot-2.wav',
+        audio: './audio/kids/toldot-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'יִצְחָק זָרַע שָׂדֶה בִּשְׁנַת בַּצֹּרֶת — וְהַקָּדוֹשׁ בָּרוּךְ הוּא בֵּרַךְ אוֹתוֹ בְּיְבוּל עָצוּם שֶׁל מֵאָה שְׁעָרִים, פִּי מֵאָה מִמַּה שֶּׁזָּרַע! הַשָּׂדוֹת נִתְמַלְּאוּ בְּחִטָּה זְהוּבָה וּשְׂפָע שֶׁל טוֹב.',
@@ -363,7 +363,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'חֲפִירַת הַבְּאֵרוֹת שֶׁל שָׁלוֹם',
         image: './assets/images/kids/toldot-3.jpg',
-        audio: './audio/kids/toldot-3.wav',
+        audio: './audio/kids/toldot-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'יִצְחָק לֹא רָצָה לָרִיב עִם שְׁכֵנָיו עַל בְּאֵרוֹת הַמַּיִם. בְּסַבְלָנוּת וּבְשֶׁקֶט הוּא חָפַר עוֹד בְּאֵר וְעוֹד בְּאֵר עַד שֶׁקָּרָא לַבְּאֵר ״רְחֹבוֹת״ — כִּי ה׳ הִרְחִיב לָהֶם אֶת הַמָּקוֹם בְּשָׁלוֹם.',
@@ -371,7 +371,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הַבְּרָכָה שֶׁל יִצְחָק לְיַעֲקֹב',
         image: './assets/images/kids/toldot-4.jpg',
-        audio: './audio/kids/toldot-4.wav',
+        audio: './audio/kids/toldot-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'בְּסוֹף הַפָּרָשָׁה בֵּרַךְ יִצְחָק אֶת יַעֲקֹב בִּבְרָכָה חַמָּה וּמְיֻחֶדֶת: ״וְיִתֶּן לְךָ הָאֱלֹהִים מִטַּל הַשָּׁמַיִם וּמִשְׁמַנֵּי הָאָרֶץ וְרֹב דָּגָן וְתִירֹשׁ״ — בְּרָכָה שֶׁל טוֹב וּבְרָכָה לְדוֹרוֹת.',
@@ -413,7 +413,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'חֲלוֹם סֻלַּם יַעֲקֹב בְּבֵית אֵל',
         image: './assets/images/kids/vayetzei-1.jpg',
-        audio: './audio/kids/vayetzei-1.wav',
+        audio: './audio/kids/vayetzei-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'כְּשֶׁיָּצָא יַעֲקֹב אָבִינוּ לַדֶּרֶךְ, הוּא עָצַר לִישֹׁן תַּחַת כִּפַּת הַשָּׁמַיִם וְחָלַם חֲלוֹם מַדְהִים: סֻלָּם זָהוֹב נִצָּב אַרְצָה וְרֹאשׁוֹ מַגִּיעַ הַשָּׁמַיְמָה, וּמַלְאֲכֵי ה׳ עוֹלִים וְיוֹרְדִים בּוֹ!',
@@ -421,7 +421,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הַבְּאֵר וְהָאֶבֶן הַגְּדוֹלָה בְּחָרָן',
         image: './assets/images/kids/vayetzei-2.jpg',
-        audio: './audio/kids/vayetzei-2.wav',
+        audio: './audio/kids/vayetzei-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'יַעֲקֹב הִגִּיעַ לְחָרָן וְרָאָה בְּאֵר מְכֻסָּה בְּאֶבֶן כְּבֵדָה שֶׁרַק רוֹעִים רַבִּים יָכְלוּ לְהָזִיז יַחַד. בְּכֹחַ הַבְּרָכָה שֶׁלּוֹ הֵרִים יַעֲקֹב אֶת הָאֶבֶן בְּקַלּוּת וְהִשְׁקָה אֶת הַצֹּאן בְּחִיּוּךְ.',
@@ -429,7 +429,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'עֲבוֹדָה נֶאֱמָנָה וּבְרָכָה בַּצֹּאן',
         image: './assets/images/kids/vayetzei-3.jpg',
-        audio: './audio/kids/vayetzei-3.wav',
+        audio: './audio/kids/vayetzei-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'יַעֲקֹב עָבַד עֶשְׂרִים שָׁנָה בְּיֹשֶׁר וּבְנֶאֱמָנוּת מֻחְלֶטֶת, דָּאַג לְכָל כֶּבֶשׂ וּטְלֶה בְּרַחֲמִים — וְהַקָּדוֹשׁ בָּרוּךְ הוּא בֵּרַךְ אוֹתוֹ בְּצֹאן רַב וּבְמִשְׁפָּחָה גְּדוֹלָה שֶׁהִיא שְׁנֵים עָשָׂר הַשְּׁבָטִים.',
@@ -437,7 +437,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'חֲזָרָה בְּשִׂמְחָה לְאֶרֶץ יִשְׂרָאֵל',
         image: './assets/images/kids/vayetzei-4.jpg',
-        audio: './audio/kids/vayetzei-4.wav',
+        audio: './audio/kids/vayetzei-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'בְּתוֹם עֶשְׂרִים שָׁנָה אָמַר ה׳ לְיַעֲקֹב: ״שׁוּב אֶל אֶרֶץ אֲבוֹתֶיךָ!״. בְּאוֹר הַבֹּקֶר הַזָּהוֹב יָצְאוּ יַעֲקֹב וּמִשְׁפַּחְתּוֹ בְּשִׂמְחָה וּבְתוֹדָה חֲזָרָה אֶל הָאָרֶץ הַמֻּבְטַחַת.',
@@ -479,7 +479,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'תְּפִלָּה, דּוֹרוֹן וְהֲכָנָה לְשָׁלוֹם',
         image: './assets/images/kids/vayishlach-1.jpg',
-        audio: './audio/kids/vayishlach-1.wav',
+        audio: './audio/kids/vayishlach-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'לִפְנֵי שֶׁפָּגַשׁ יַעֲקֹב אָבִינוּ אֶת עֵשָׂו אָחִיו, הוּא הִתְכּוֹנֵן בִּשְׁלוֹשׁ דְּרָכִים: שָׁלַח מַתָּנוֹת יָפוֹת שֶׁל שָׁלוֹם, הִתְפַּלֵּל בְּכָל הַלֵּב לַקָּדוֹשׁ בָּרוּךְ הוּא (״קָטֹנְתִּי מִכֹּל הַחֲסָדִים״) וְשָׁמַר עַל מִשְׁפַּחְתּוֹ.',
@@ -487,7 +487,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'עֲלוֹת הַשַּׁחַר עַל נַחַל יַבֹּק',
         image: './assets/images/kids/vayishlach-2.jpg',
-        audio: './audio/kids/vayishlach-2.wav',
+        audio: './audio/kids/vayishlach-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'אַחֲרֵי לַיְלָה אָרֹךְ עַל יַד נַחַל יַבֹּק, עָלָה עַמּוּד הַשַּׁחַר וְהַמַּלְאָךְ בֵּרַךְ אֶת יַעֲקֹב בְּשֵׁם חָדָשׁ וּמְיֻחָד: ״יִשְׂרָאֵל״! מִשְּׁמוֹ שֶׁל יַעֲקֹב אָבִינוּ נִקְרָא עַם יִשְׂרָאֵל כֻּלּוֹ עַד הַיּוֹם.',
@@ -495,7 +495,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'מִפְגָּשׁ שֶׁל שָׁלוֹם וּסְלִיחָה',
         image: './assets/images/kids/vayishlach-3.jpg',
-        audio: './audio/kids/vayishlach-3.wav',
+        audio: './audio/kids/vayishlach-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'כְּשֶׁהִגִּיעַ רֶגַע הַמִּפְגָּשׁ, קָרְאָה הַפְּתָעָה נִפְלָאָה: עֵשָׂו רָץ לִקְרַאת יַעֲקֹב, חִבֵּק אוֹתוֹ וְנָשַׁק לוֹ — וְהָאַחִים נִפְרְדוּ בְּשָׁלוֹם וּבְשִׂמְחָה גְּדוֹלָה.',
@@ -503,7 +503,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הַמַּצֵּבָה וְהַמִּזְבֵּחַ בְּבֵית אֵל',
         image: './assets/images/kids/vayishlach-4.jpg',
-        audio: './audio/kids/vayishlach-4.wav',
+        audio: './audio/kids/vayishlach-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'יַעֲקֹב הִמְשִׁיךְ לְבֵית אֵל, בָּנָה שָׁם מִזְבֵּחַ לַקָּדוֹשׁ בָּרוּךְ הוּא וְהוֹדָה לוֹ עַל שֶׁשָּׁמַר עָלָיו בְּכָל הַדֶּרֶךְ וְהֶחֱזִיר אוֹתוֹ לְאֶרֶץ יִשְׂרָאֵל בְּשָׁלוֹם.',
@@ -545,7 +545,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'כְּתֹנֶת הַפַּסִּים הַצִּבְעוֹנִית',
         image: './assets/images/kids/vayeshev-1.jpg',
-        audio: './audio/kids/vayeshev-1.wav',
+        audio: './audio/kids/vayeshev-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'יַעֲקֹב אָבִינוּ אָהַב מְאוֹד אֶת יוֹסֵף בְּנוֹ וְתָפַר לוֹ כְּתֹנֶת פַּסִּים יָפָה וְצִבְעוֹנִית. יוֹסֵף הָיָה נַעַר חָכָם שֶׁשָּׁמַר תָּמִיד עַל כְּבוֹד אָבִיו וְעַל דִּבְרֵי הַתּוֹרָה.',
@@ -553,7 +553,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'חֲלוֹם הָאֲלֻמּוֹת בַּשָּׂדֶה',
         image: './assets/images/kids/vayeshev-2.jpg',
-        audio: './audio/kids/vayeshev-2.wav',
+        audio: './audio/kids/vayeshev-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'יוֹסֵף חָלַם שֶׁהוּא וְאֶחָיו מְאַלְּמִים אֲלֻמּוֹת חִטָּה בַּשָּׂדֶה — וְהִנֵּה הָאֲלֻמָּה שֶׁלּוֹ קָמָה וְנִצָּבָה, וְכָל אֲלֻמּוֹת אֶחָיו מִסְתּוֹבְבוֹת וּמִשְׁתַּחֲווֹת אֵלֶיהָ!',
@@ -561,7 +561,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'שַׁיָּרַת הַבְּשָׂמִים בַּדֶּרֶךְ לְמִצְרַיִם',
         image: './assets/images/kids/vayeshev-3.jpg',
-        audio: './audio/kids/vayeshev-3.wav',
+        audio: './audio/kids/vayeshev-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'אֲפִלּוּ כְּשֶׁנִּקְלַע יוֹסֵף לְמַסָּע קָשֶׁה לְמִצְרַיִם, דָּאַג לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא בְּחֶמְלָה: בְּמָקוֹם שַׁיָּרָה שֶׁל דָּבָר רַע, בָּאָה שַׁיָּרַת גְּמַלִּים הַנּוֹשֵׂאת בְּשָׂמִים רֵיחָנִיִּים — סִימָן שֶׁה׳ לֹא עוֹזֵב אוֹתוֹ לְעוֹלָם.',
@@ -569,7 +569,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'אֱמוּנָה וְתִקְוָה גַּם בְּמִצְרַיִם',
         image: './assets/images/kids/vayeshev-4.jpg',
-        audio: './audio/kids/vayeshev-4.wav',
+        audio: './audio/kids/vayeshev-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'בְּמִצְרַיִם נִשְׁאַר יוֹסֵף יָשָׁר, אָמִין וּמַאֲמִין בַּה׳. הוּא פָּתַר אֶת חֲלוֹמוֹת שַׂר הַמַּשְׁקִים וְשַׂר הָאוֹפִים וְיָדַע בְּכָל לִבּוֹ: ״מֵאֵת ה׳ הַפִּתְרוֹנוֹת!״ — וּבְקָרוֹב יָאִיר עָלָיו אוֹר גָּדוֹל.',
@@ -611,7 +611,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'חֲלוֹם פַּרְעֹה עַל שְׂפַת הַיְּאוֹר',
         image: './assets/images/kids/miketz-1.jpg',
-        audio: './audio/kids/miketz-1.wav',
+        audio: './audio/kids/miketz-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'לַיְלָה אֶחָד חָלַם פַּרְעֹה מֶלֶךְ מִצְרַיִם חֲלוֹם מוּזָר: שֶׁבַע פָּרוֹת יָפוֹת וּבְרִיאוֹת עָלוּ מִן הַיְּאוֹר, וְאַחֲרֵיהֶן שֶׁבַע פָּרוֹת רָזוֹת. אַף חָכָם בְּמִצְרַיִם לֹא יָדַע לִפְתֹּר אֶת הַחֲלוֹם — עַד שֶׁקָּרְאוּ לְיוֹסֵף!',
@@ -619,7 +619,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'יוֹסֵף מִתְמַנֶּה לְמִשְׁנֶה לַמֶּלֶךְ',
         image: './assets/images/kids/miketz-2.jpg',
-        audio: './audio/kids/miketz-2.wav',
+        audio: './audio/kids/miketz-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'יוֹסֵף פָּתַר בְּחָכְמָה וּבְאֱמוּנָה: יִהְיוּ שֶׁבַע שְׁנוֹת שֹׁבַע וְאַחֲרֵיהֶן שֶׁבַע שְׁנוֹת רָעָב, וְהִצִּיעַ לֶאֱגֹר תְּבוּאָה מֵרֹאשׁ. פַּרְעֹה הִתְפַּעֵל מְאוֹד, שָׂם טַבַּעַת זָהָב עַל יַד יוֹסֵף וּמִנָּה אוֹתוֹ לְמִשְׁנֶה לַמֶּלֶךְ!',
@@ -627,7 +627,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'אֲסָמִים מְלֵאִים בְּחִטָּה זְהוּבָה',
         image: './assets/images/kids/miketz-3.jpg',
-        audio: './audio/kids/miketz-3.wav',
+        audio: './audio/kids/miketz-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'בְּשֶׁבַע שְׁנוֹת הַשֹּׁבַע בָּנָה יוֹסֵף אֲסָמִים עֲנָקִיִּים וּמִלֵּא אוֹתָם בְּחִטָּה זְהוּבָה לָרֹב. כְּשֶׁהִגִּיעוּ שְׁנוֹת הָרָעָב, הָיוּ מַחסְנֵי יוֹסֵף מְלֵאִים לְהַאֲכִיל אֶת כָּל מִצְרַיִם וְגַם אֶת מִשְׁפַּחְתּוֹ מֵאֶרֶץ כְּנַעַן.',
@@ -635,7 +635,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הָאַחִים מַגִּיעִים וּגְבִיעַ הַכֶּסֶף',
         image: './assets/images/kids/miketz-4.jpg',
-        audio: './audio/kids/miketz-4.wav',
+        audio: './audio/kids/miketz-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'אֶחָיו שֶׁל יוֹסֵף יָרְדוּ לְמִצְרַיִם לִקְנוֹת אֹכֶל. הֵם לֹא זִהוּ אֶת יוֹסֵף — אֲבָל יוֹסֵף הִתְרַגֵּשׁ, מִלֵּא אֶת שַׂקֵּיהֶם בִּתְבוּאָה וְשָׂם אֶת גְּבִיעַ הַכֶּסֶף בְּשַׂקּוֹ שֶׁל בִּנְיָמִין הַקָּטָן, כְּדֵי לִרְאוֹת אֶת אַהֲבָתָם הָאֲמִתִּית זֶה לָזֶה.',
@@ -677,7 +677,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'אֹמֶץ וְאַחֲוָה — ״אֲנִי יוֹסֵף!״',
         image: './assets/images/kids/vayigash-1.jpg',
-        audio: './audio/kids/vayigash-1.wav',
+        audio: './audio/kids/vayigash-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'יְהוּדָה נִגַּשׁ בְּאֹמֶץ וּבְכָבוֹד לְיוֹסֵף וּבִקֵּשׁ לִשְׁמֹר עַל בִּנְיָמִין הַקָּטָן. כְּשֶׁרָאָה יוֹסֵף אֶת הָאַהֲבָה הַגְּדוֹלָה בֵּין הָאַחִים, הוּא הִתְרַגֵּשׁ עַד דְּמָעוֹת, אָמַר: ״אֲנִי יוֹסֵף, הַעוֹד אָבִי חָי?!״ — וְסָלַח לְכֻלָּם בְּלֵב שָׁלֵם.',
@@ -685,7 +685,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הָעֲגָלוֹת שֶׁל בְּשׂוֹרָה טוֹבָה',
         image: './assets/images/kids/vayigash-2.jpg',
-        audio: './audio/kids/vayigash-2.wav',
+        audio: './audio/kids/vayigash-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'יוֹסֵף שָׁלַח עֲגָלוֹת יָפוֹת עֲמוּסוֹת כָּל טוּב אֶל אֶרֶץ כְּנַעַן. כְּשֶׁרָאָה יַעֲקֹב אָבִינוּ אֶת הָעֲגָלוֹת וְשָׁמַע שֶׁיּוֹסֵף חַי, שָׂמַח לִבּוֹ בְּשִׂמְחָה עֲצוּמָה — ״וַתְּחִי רוּחַ יַעֲקֹב אֲבִיהֶם!״',
@@ -693,7 +693,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: '״אַל תִּירָא״ בִּבְאֵר שֶׁבַע',
         image: './assets/images/kids/vayigash-3.jpg',
-        audio: './audio/kids/vayigash-3.wav',
+        audio: './audio/kids/vayigash-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'בַּדֶּרֶךְ לְמִצְרַיִם עָצַר יַעֲקֹב בִּבְאֵר שֶׁבַע לְהִתְפַּלֵּל וּלְהוֹדוֹת לַה׳. בַּלַּיְלָה הִבְטִיחַ לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא: ״אַל תִּירָא מֵרְדָה מִצְרַיְמָה, אָנֹכִי אֵרֵד עִמְּךָ וְאָנֹכִי אַעַלְךָ גַּם עָלֹה״.',
@@ -701,7 +701,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'מִפְגָּשׁ מְרַגֵּשׁ וּבַיִת בְּאֶרֶץ גֹּשֶׁן',
         image: './assets/images/kids/vayigash-4.jpg',
-        audio: './audio/kids/vayigash-4.wav',
+        audio: './audio/kids/vayigash-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'אַחֲרֵי עֶשְׂרִים וּשְׁתַּיִם שָׁנָה נִפְגְּשׁוּ יַעֲקֹב וְיוֹסֵף בְּחִבּוּק מְרַגֵּשׁ וּבִשְׂמָחָה שֶׁל תּוֹדָה לַה׳. כָּל הַמִּשְׁפָּחָה הִתְיַשְּׁבָה יַחַד בְּשָׁלוֹם בְּאֶרֶץ גֹּשֶׁן הַיְרֻקָּה וְהַמְּבֹרֶכֶת.',
@@ -743,7 +743,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'בִּרְכַּת לֵיל שַׁבָּת — אֶפְרַיִם וּמְנַשֶּׁה',
         image: './assets/images/kids/vayechi-1.jpg',
-        audio: './audio/kids/vayechi-1.wav',
+        audio: './audio/kids/vayechi-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'לִפְנֵי שֶׁנִּפְרַד מֵהֶם, בֵּרַךְ יַעֲקֹב אָבִינוּ אֶת בְּנֵי יוֹסֵף — אֶפְרַיִם וּמְנַשֶּׁה: ״בְּךָ יְבָרֵךְ יִשְׂרָאֵל לֵאמֹר: יְשִׂמְךָ אֱלֹהִים כְּאֶפְרַיִם וְכִמְנַשֶּׁה!״ — הַבְּרָכָה הַיְקָרָה שֶׁהוֹרִים מְבָרְכִים אֶת יַלְדֵיהֶם בְּכָל לֵיל שַׁבָּת.',
@@ -751,7 +751,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'שְׁנֵים עָשָׂר הַשְּׁבָטִים — כֹּחַ שֶׁל אַחְדוּת',
         image: './assets/images/kids/vayechi-2.jpg',
-        audio: './audio/kids/vayechi-2.wav',
+        audio: './audio/kids/vayechi-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'יַעֲקֹב קָרָא לְכָל שְׁנֵים עָשָׂר בָּנָיו וּבֵרַךְ כָּל אֶחָד לְפִי מַעֲלוֹתָיו וְכִשְׁרוֹנוֹתָיו הַמְּיֻחָדִים. כְּשֶׁכָּל שֵׁבֶט מֵבִיא אֶת הַיֹּפִי שֶׁלּוֹ — יַחַד הֵם בּוֹנִים עַם חָזָק וּמְאֻחָד!',
@@ -759,7 +759,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'בֵּן פֹּרָת יוֹסֵף — בְּרָכָה עֲלֵי עָיִן',
         image: './assets/images/kids/vayechi-3.jpg',
-        audio: './audio/kids/vayechi-3.wav',
+        audio: './audio/kids/vayechi-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'לְיוֹסֵף הַצַּדִּיק נָתַן יַעֲקֹב בְּרָכָה מְלֵאָה בְּאוֹר וּבְטוֹב: כְּמוֹ גֶּפֶן רַעֲנַנָּה הַגְּדֵלָה עַל מַעְיַן מַיִם חַיִּים וְנוֹשֵׂאת פְּרִי מָתוֹק — כָּךְ יָאִיר יוֹסֵף וְיִבְרַךְ תָּמִיד.',
@@ -767,7 +767,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'חֲזַק חֲזַק וְנִתְחַזֵּק! — סִיּוּם סֵפֶר בְּרֵאשִׁית',
         image: './assets/images/kids/vayechi-4.jpg',
-        audio: './audio/kids/vayechi-4.wav',
+        audio: './audio/kids/vayechi-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'בְּסִיּוּם פָּרָשַׁת וַיְחִי אָנוּ מְסַיְּמִים בְּשִׂמְחָה אֶת סֵפֶר בְּרֵאשִׁית כֻּלּוֹ! כָּל הַקָּהָל קָם בְּבֵית הַכְּנֶסֶת וְקוֹרֵא בְּקוֹל גָּדוֹל וּבְתִקְוָה: ״חֲזַק חֲזַק וְנִתְחַזֵּק!״ — לְהַמְשִׁיךְ וְלִצְמֹחַ בַּתּוֹרָה וּבְמַעֲשִׂים טוֹבִים.',
@@ -809,7 +809,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הַתֵּבָה הַקְּטַנָּה בֵּין קְנֵי הַסּוּף',
         image: './assets/images/kids/shemot-1.jpg',
-        audio: './audio/kids/shemot-1.wav',
+        audio: './audio/kids/shemot-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'כְּשֶׁפַּרְעֹה הִכְבִּיד עַל עַם יִשְׂרָאֵל בְּמִצְרַיִם, שָׂמָה יוֹכֶבֶד אֶת תִּינוֹקָהּ בְּתֵבַת גֹּמֶא מְרֻפֶּדֶת בֵּין קְנֵי הַסּוּף עַל שְׂפַת הַיְּאוֹר — וּמִרְיָם אֲחוֹתוֹ עָמְדָה מֵרָחוֹק לִשְׁמֹר עָלָיו בְּאַהֲבָה. ה׳ שָׁמַר עַל הַתֵּבָה וְהֵבִיא אוֹתָהּ אֶל בַּת פַּרְעֹה, שֶׁקָּרְאָה לוֹ מֹשֶׁה!',
@@ -817,7 +817,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הַסְּנֶה הַבּוֹעֵר בְּהַר חוֹרֵב',
         image: './assets/images/kids/shemot-2.jpg',
-        audio: './audio/kids/shemot-2.wav',
+        audio: './audio/kids/shemot-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'בַּמִּדְבָּר רָאָה מֹשֶׁה מַרְאֶה מַדְהִים: שִׂיחַ יָרֹק בּוֹעֵר בְּאֵשׁ זְהוּבָה, וְאַף עָלֶה אֶחָד לֹא נִשְׂרָף! מִתּוֹךְ הַסְּנֶה קָרָא הַקָּדוֹשׁ בָּרוּךְ הוּא לְמֹשֶׁה וְשָׁלַח אוֹתוֹ לִגְאֹל אֶת עַם יִשְׂרָאֵל מִמִּצְרַיִם.',
@@ -825,7 +825,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הָרוֹעֶה הַנֶּאֱמָן בְּמִדְיָן',
         image: './assets/images/kids/shemot-3.jpg',
-        audio: './audio/kids/shemot-3.wav',
+        audio: './audio/kids/shemot-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'חֲכָמֵינוּ מְסַפְּרִים שֶׁכְּשֶׁבָּרַח גְּדִי קָטָן מִן הָעֵדֶר, רָץ מֹשֶׁה אַחֲרָיו עַד מַעְיַן מַיִם וְנָשָׂא אוֹתוֹ בְּרַחֲמִים עַל כְּתֵפָיו. אָמַר ה׳: ״יֵשׁ לְךָ רַחֲמִים עַל גְּדִי קָטָן — אַתָּה תִּהְיֶה רוֹעֶה שֶׁל עַם יִשְׂרָאֵל!״',
@@ -833,7 +833,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'אוֹר שֶׁל תִּקְוָה וּגְאֻלָּה',
         image: './assets/images/kids/shemot-4.jpg',
-        audio: './audio/kids/shemot-4.wav',
+        audio: './audio/kids/shemot-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'מֹשֶׁה וְאַהֲרֹן אָחִיו נִפְגְּשׁוּ בְּשִׂמְחָה וּבְלֵב שָׁמֵחַ וְשָׁבוּ אֶל מִצְרַיִם לְבַשֵּׂר לְעַם יִשְׂרָאֵל: הַקָּדוֹשׁ בָּרוּךְ הוּא רוֹאֶה אֶתְכֶם, שׁוֹמֵעַ אֶת תְּפִלַּתְכֶם — וְאוֹר הַגְּאֻלָּה כְּבָר זוֹרֵחַ!',
@@ -875,7 +875,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'אַרְבַּע לְשׁוֹנוֹת הַגְּאֻלָּה וְאַרְבַּע כּוֹסוֹת',
         image: './assets/images/kids/vaera-1.jpg',
-        audio: './audio/kids/vaera-1.wav',
+        audio: './audio/kids/vaera-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'הַקָּדוֹשׁ בָּרוּךְ הוּא הִבְטִיחַ לְעַם יִשְׂרָאֵל אַרְבַּע הַבְטָחוֹת נִפְלָאוֹת שֶׁל גְּאֻלָּה: ״וְהוֹצֵאתִי, וְהִצַּלְתִּי, וְגָאַלְתִּי, וְלָקַחְתִּי!״ — וּלְזֵכֶר אַרְבַּע הַהַבְטָחוֹת הַלָּלוּ אָנוּ שׁוֹתִים אַרְבַּע כּוֹסוֹת בְּלֵיל הַסֵּדֶר.',
@@ -883,7 +883,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הַפֶּלֶא עַל שְׂפַת הַיְּאוֹר',
         image: './assets/images/kids/vaera-2.jpg',
-        audio: './audio/kids/vaera-2.wav',
+        audio: './audio/kids/vaera-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'מֹשֶׁה וְאַהֲרֹן בָּאוּ לְפַרְעֹה וְהֶרְאוּ לוֹ שֶׁה׳ שׁוֹלֵט בַּכֹּל. כְּשֶׁסֵּרַב פַּרְעֹה לְשַׁלֵּחַ אֶת עַם יִשְׂרָאֵל, הֵחֵלּוּ שֶׁבַע מַכּוֹת פֶּלֶא בְּמִצְרַיִם — וְרִאשׁוֹנָה הָיְתָה מַכַּת דָּם בַּיְּאוֹר.',
@@ -891,7 +891,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הַשְּׁמִירָה עַל אֶרֶץ גֹּשֶׁן',
         image: './assets/images/kids/vaera-3.jpg',
-        audio: './audio/kids/vaera-3.wav',
+        audio: './audio/kids/vaera-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'לַמְרוֹת הַסְּעָרָה בְּמִצְרַיִם, שָׁמַר הַקָּדוֹשׁ בָּרוּךְ הוּא עַל עַם יִשְׂרָאֵל בְּאֶרֶץ גֹּשֶׁן! שָׁם הָיָה שָׁקֵט, שֶׁמֶשׁ חַמָּה וְשָׁלוֹם — כְּדֵי שֶׁכֻּלָּם יֵדְעוּ שֶׁה׳ מַבְדִּיל וְשׁוֹמֵר עַל בָּנָיו.',
@@ -899,7 +899,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'נֵס הָאֵשׁ וְהַקֶּרַח בְּמַכַּת הַבָּרָד',
         image: './assets/images/kids/vaera-4.jpg',
-        audio: './audio/kids/vaera-4.wav',
+        audio: './audio/kids/vaera-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'בְּמַכַּת הַבָּרָד קָרָה נֵס מַדְהִים: אֵשׁ חַמָּה וּבָרָד שֶׁל קֶרַח יָרְדוּ יַחַד מִן הַשָּׁמַיִם בְּשָׁלוֹם — הָאֵשׁ לֹא הֵמִיסָה אֶת הַקֶּרַח וְהַקֶּרַח לֹא כִּבָּה אֶת הָאֵשׁ, לְהוֹרוֹת אֶת כֹּחוֹ הָאֵינְסוֹפִי שֶׁל בּוֹרֵא עוֹלָם!',
@@ -941,7 +941,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'אוֹר בְּכָל מוֹשְׁבוֹת יִשְׂרָאֵל',
         image: './assets/images/kids/bo-1.jpg',
-        audio: './audio/kids/bo-1.wav',
+        audio: './audio/kids/bo-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'בְּמַכַּת חֹשֶׁךְ יָרַד חֹשֶׁךְ עָמֹק עַל כָּל מִצְרַיִם, אֲבָל נֵס נִפְלָא קָרָה: ״וּלְכָל בְּנֵי יִשְׂרָאֵל הָיָה אוֹר בְּמוֹשְׁבֹתָם!״ — בְּכָל בַּיִת יְהוּדִי זָרַח אוֹר חָם וּמֵאִיר שֶׁל אֱמוּנָה.',
@@ -949,7 +949,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הַמִּצְוָה הָרִאשׁוֹנָה — קִדּוּשׁ הַחֹדֶשׁ',
         image: './assets/images/kids/bo-2.jpg',
-        audio: './audio/kids/bo-2.wav',
+        audio: './audio/kids/bo-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'מִמִּצְרַיִם נָתַן ה׳ לְעַם יִשְׂרָאֵל אֶת הַמִּצְוָה הָרִאשׁוֹנָה שֶׁלָּהֶם כְּעַם: לִצְפּוֹת בַּיָּרֵחַ הֶחָדָשׁ וּלְקַדֵּשׁ אֶת רֹאשׁ הַחֹדֶשׁ! ״הַחֹדֶשׁ הַזֶּה לָכֶם רֹאשׁ חֳדָשִׁים״ — כְּמוֹ שֶׁהַיָּרֵחַ מִתְחַדֵּשׁ, כָּךְ גַּם אֲנַחְנוּ יְכוֹלִים תָּמִיד לְהִתְחַדֵּשׁ לְטוֹבָה.',
@@ -957,7 +957,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'לֵיל הַסֵּדֶר הָרִאשׁוֹן וְהַמַּצּוֹת',
         image: './assets/images/kids/bo-3.jpg',
-        audio: './audio/kids/bo-3.wav',
+        audio: './audio/kids/bo-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'בַּלַּיְלָה הַמְּיֻחָד שֶׁל פֶּסַח הִתְכַּנְּסוּ כָּל הַמִּשְׁפָּחוֹת בְּשִׂמְחָה וּבְהִתְרַגְּשׁוּת לֶאֱכֹל מַצּוֹת וּמָרוֹר וּלְהוֹדוֹת לַקָּדוֹשׁ בָּרוּךְ הוּא. מֵאָז עַד הַיּוֹם אָנוּ מְסַפְּרִים אֶת הַסִּפּוּר בְּכָל לֵיל סֵדֶר: ״וְהִגַּדְתָּ לְבִנְךָ״!',
@@ -965,7 +965,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'יוֹצְאִים מֵעַבְדוּת לְחֵרוּת!',
         image: './assets/images/kids/bo-4.jpg',
-        audio: './audio/kids/bo-4.wav',
+        audio: './audio/kids/bo-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'בְּאוֹר הַבֹּקֶר יָצָא עַם יִשְׂרָאֵל מִמִּצְרַיִם בְּשִׂמְחָה וּבְאֱמוּנָה גְּדוֹלָה — מֵעַבְדוּת לְחֵרוּת, מֵאֲפֵלָה לְאוֹר גָּדוֹל, בַּדֶּרֶךְ לְקַבֵּל אֶת הַתּוֹרָה בְּהַר סִינַי!',
@@ -1007,7 +1007,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'עַמּוּד הֶעָנָן וְעַמּוּד הָאֵשׁ',
         image: './assets/images/kids/beshalach-1.jpg',
-        audio: './audio/kids/beshalach-1.wav',
+        audio: './audio/kids/beshalach-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'בַּדֶּרֶךְ בַּמִּדְבָּר לֹא הָיוּ עַם יִשְׂרָאֵל לְבַד לְרֶגַע: בַּיּוֹם הִנְחָה אוֹתָם עַמּוּד עָנָן לָבָן וְרַךְ, וּבַלַּיְלָה הֵאִיר לָהֶם עַמּוּד אֵשׁ זָהוֹב שֶׁשָּׁמַר עַל דַּרְכָּם בְּשָׁלוֹם!',
@@ -1015,7 +1015,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'נֵס קְרִיעַת יַם סוּף',
         image: './assets/images/kids/beshalach-2.jpg',
-        audio: './audio/kids/beshalach-2.wav',
+        audio: './audio/kids/beshalach-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'כְּשֶׁהִגִּיעוּ לִשְׂפַת יַם סוּף, נָטָה מֹשֶׁה רַבֵּנוּ אֶת יָדוֹ עַל הַיָּם — וְקָרָה הַנֵּס הַגָּדוֹל! הַיָּם נִבְקַע לִשְׁתֵּי חוֹמוֹת שֶׁל מַיִם צְלוּלִים, וְעַם יִשְׂרָאֵל צָעֲדוּ בַּיַּבָּשָׁה בְּשִׂמְחָה וּבְבִטָּחוֹן.',
@@ -1023,7 +1023,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'שִׁירַת הַיָּם — ״אָז יָשִׁיר״',
         image: './assets/images/kids/beshalach-3.jpg',
-        audio: './audio/kids/beshalach-3.wav',
+        audio: './audio/kids/beshalach-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'אַחֲרֵי שֶׁיָּצְאוּ לִשְׂפַת הַיָּם בְּשָׁלוֹם, פָּצְחוּ כֻּלָּם בְּשִׁירַת תּוֹדָה גְּדוֹלָה: ״אָז יָשִׁיר מֹשֶׁה וּבְנֵי יִשְׂרָאֵל״! מִרְיָם וְהַנָּשִׁים הוֹצִיאוּ תֻּפִּים וְשָׁרוּ בְּשִׂמְחָה — כִּי עַל כָּל נֵס אוֹמְרִים תּוֹדָה!',
@@ -1031,7 +1031,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הַמָּן הַמָּתוֹק מִן הַשָּׁמַיִם',
         image: './assets/images/kids/beshalach-4.jpg',
-        audio: './audio/kids/beshalach-4.wav',
+        audio: './audio/kids/beshalach-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'בְּכָל בֹּקֶר יָרַד מִן הַשָּׁמַיִם לֶחֶם מְיֻחָד וּמָתוֹק — הַמָּן! וּבְכָל יוֹם שִׁשִּׁי יָרְדָה מָנָה כְּפוּלָה לִכְבוֹד שַׁבָּת קֹדֶשׁ — לָכֵן אָנוּ שָׂמִים שְׁתֵּי חַלּוֹת (לֶחֶם מִשְׁנֶה) עַל שֻׁלְחַן הַשַּׁבָּת!',
@@ -1073,7 +1073,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הָעֵצָה הַחֲכָמָה שֶׁל יִתְרוֹ',
         image: './assets/images/kids/yitro-1.jpg',
-        audio: './audio/kids/yitro-1.wav',
+        audio: './audio/kids/yitro-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'יִתְרוֹ שָׁמַע עַל כָּל הַנִּסִּים וּבָא לִשְׂמֹחַ עִם עַם יִשְׂרָאֵל. כְּשֶׁרָאָה שֶׁמֹּשֶׁה עוֹבֵד קָשֶׁה מְאוֹד לְבַד, הֵצִיעַ לוֹ עֵצָה חֲכָמָה: לְמַנּוֹת שׁוֹפְטִים טוֹבִים שֶׁיַּעַזְרוּ לוֹ — וּמֹשֶׁה הִקְשִׁיב בַּעֲנָוָה.',
@@ -1081,7 +1081,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: '״כְּאִישׁ אֶחָד בְּלֵב אֶחָד״ לְיַד הַר סִינַי',
         image: './assets/images/kids/yitro-2.jpg',
-        audio: './audio/kids/yitro-2.wav',
+        audio: './audio/kids/yitro-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'כְּשֶׁהִגִּיעַ עַם יִשְׂרָאֵל אֶל הַר סִינַי, הֵם חָנוּ יַחַד בְּשָׁלוֹם וּבְאַהֲבָה — ״כְּאִישׁ אֶחָד בְּלֵב אֶחָד״! מִסָּבִיב לָהָר הַמִּדְבָּרִי פָּרְחוּ דֶּשֶׁא וּפְרָחִים מֵרֹב שִׂמְחָה.',
@@ -1089,7 +1089,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'קוֹל שׁוֹפָר וְאוֹר מַתַּן תּוֹרָה',
         image: './assets/images/kids/yitro-3.jpg',
-        audio: './audio/kids/yitro-3.wav',
+        audio: './audio/kids/yitro-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'בְּבֹקֶר חַג שָׁבוּעוֹת יָרַד אוֹר גָּדוֹל וּמֵאִיר עַל הַר סִינַי, קוֹל שׁוֹפָר חָזָק נִשְׁמַע בַּשָּׁמַיִם — וְעַם יִשְׂרָאֵל אָמְרוּ יַחַד בְּשִׂמְחָה: ״נַעֲשֶׂה וְנִשְׁמָע!״',
@@ -1097,7 +1097,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'עֲשֶׂרֶת הַדִּבְּרוֹת — מַתָּנָה לָעוֹלָם',
         image: './assets/images/kids/yitro-4.jpg',
-        audio: './audio/kids/yitro-4.wav',
+        audio: './audio/kids/yitro-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'בְּמַעֲמַד הַר סִינַי קִבַּלְנוּ אֶת עֲשֶׂרֶת הַדִּבְּרוֹת: לְהַאֲמִין בַּה׳, לְכַבֵּד אֶת שַׁבָּת, לְכַבֵּד אָב וָאֵם, לוֹמַר אֱמֶת וְלִחְיוֹת בְּשָׁלוֹם וּבְטוֹב עִם כֻּלָּם!',
@@ -1139,7 +1139,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'יֹשֶׁר, צֶדֶק וּמֹאזְנַיִם אֲמִתִּיִּים',
         image: './assets/images/kids/mishpatim-1.jpg',
-        audio: './audio/kids/mishpatim-1.wav',
+        audio: './audio/kids/mishpatim-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'מִיָּד אַחֲרֵי מַתַּן תּוֹרָה מְלַמֶּדֶת אוֹתָנוּ פָּרָשַׁת מִשְׁפָּטִים מִצְווֹת יְקָרוֹת בֵּין אָדָם לַחֲבֵרוֹ: לִהְיוֹת יְשָׁרִים, לוֹמַר תָּמִיד אֱמֶת וְלִשְׁמֹר עַל רְכוּשׁ וְכָבוֹד שֶׁל כָּל אֶחָד וְאֶחָד.',
@@ -1147,7 +1147,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'הֲשָׁבַת אֲבֵדָה וְעֶזְרָה בַּדֶּרֶךְ',
         image: './assets/images/kids/mishpatim-2.jpg',
-        audio: './audio/kids/mishpatim-2.wav',
+        audio: './audio/kids/mishpatim-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'כְּשֶׁמּוֹצְאִים מַשֶּׁהוּ שֶׁאָבַד לְחָבֵר אוֹ כְּשֶׁרוֹאִים מִישֶׁהוּ שֶׁזָּקוּק לְעֶזְרָה — רָצִים לַעֲזֹר וּלְהָשִׁיב בְּשִׂמְחָה! כָּךְ הוֹפְכִים אֶת הָעוֹלָם לְמָקוֹם חַם וְטוֹב יוֹתֵר.',
@@ -1155,7 +1155,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'מְנוּחַת הַשַּׁבָּת — גַּם לַחַיּוֹת!',
         image: './assets/images/kids/mishpatim-3.jpg',
-        audio: './audio/kids/mishpatim-3.wav',
+        audio: './audio/kids/mishpatim-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'הַתּוֹרָה דּוֹאֶגֶת בְּרַחֲמִים לְכֻלָּם: בְּיוֹם הַשַּׁבָּת נָחִים לֹא רַק אֲנַחְנוּ, אֶלָּא גַּם הָעוֹבְדִים וְהַחַיּוֹת שֶׁעוֹזְרוֹת לָנוּ! כָּל יְצוּר חַי זוֹכֶה לִמְנוּחָה וּלְכָבוֹד.',
@@ -1163,7 +1163,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'כֶּתֶר שֶׁל ״נַעֲשֶׂה וְנִשְׁמָע״',
         image: './assets/images/kids/mishpatim-4.jpg',
-        audio: './audio/kids/mishpatim-4.wav',
+        audio: './audio/kids/mishpatim-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'בְּסוֹף הַפָּרָשָׁה קָרְאוּ כָּל עַם יִשְׂרָאֵל בְּאֹהַב וּבִבִטָּחוֹן גָּמוּר: ״כֹּל אֲשֶׁר דִּבֶּר ה׳ נַעֲשֶׂה וְנִשְׁמָע!״ — וְחֲכָמֵינוּ מְסַפְּרִים שֶׁלְּכָל אֶחָד הִגִּיעוּ שְׁנֵי כִּתְרֵי אוֹר מִן הַשָּׁמַיִם!',
@@ -1205,7 +1205,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'נִדְבַת הַלֵּב — תְּרוּמָה לַמִּשְׁכָּן',
         image: './assets/images/kids/terumah-1.jpg',
-        audio: './audio/kids/terumah-1.wav',
+        audio: './audio/kids/terumah-1.mp3',
         duration: 14,
         motion: 'zoom-in',
         caption: 'הַקָּדוֹשׁ בָּרוּךְ הוּא בִּקֵּשׁ מֵעַם יִשְׂרָאֵל לְהָבִיא תְּרוּמָה לִבְנִיַּת הַמִּשְׁכָּן: זָהָב, כֶּסֶף, נְחֹשֶׁת, צֶמֶר תְּכֵלֶת וְאַרְגָּמָן, עֲצֵי שִׁטִּים וְשֶׁמֶן זַיִת זָךְ — וְכֻלָּם הֵבִיאוּ בְּשִׂמְחָה וּבְלֵב פָּתוּחַ!',
@@ -1213,7 +1213,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'אֲרוֹן הַבְּרִית וְהַכְּרוּבִים',
         image: './assets/images/kids/terumah-2.jpg',
-        audio: './audio/kids/terumah-2.wav',
+        audio: './audio/kids/terumah-2.mp3',
         duration: 15,
         motion: 'pan-left',
         caption: 'בְּלֵב הַמִּשְׁכָּן עָמַד אֲרוֹן הַבְּרִית הַמְּצֻפֶּה זָהָב, וּבְתוֹכוֹ שְׁנֵי לוּחוֹת הַבְּרִית הַיְקָרִים. מֵעָלָיו פָּרְשׂוּ שְׁנֵי הַכְּרוּבִים אֶת כַּנְפֵיהֶם זֶה לִקְרַאת זֶה — סִימָן שֶׁל אַהֲבָה וְקֶרֶב בֵּין ה׳ לְבֵין עַם יִשְׂרָאֵל.',
@@ -1221,7 +1221,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: 'מְנוֹרַת הַזָּהָב הַטְּהוֹרָה',
         image: './assets/images/kids/terumah-3.jpg',
-        audio: './audio/kids/terumah-3.wav',
+        audio: './audio/kids/terumah-3.mp3',
         duration: 15,
         motion: 'pan-right',
         caption: 'מִזָּהָב טָהוֹר אֶחָד הֵכִינוּ אֶת הַמְּנוֹרָה עִם שִׁבְעָה קָנִים וְעִטּוּרֵי פְּרָחִים. שֶׁבַע הַלְּהָבוֹת הַקְּטַנּוֹת שֶׁלָּהּ הֵאִירוּ אֶת הַמִּשְׁכָּן בְּאוֹר חָם וְרָגוּעַ — כְּמוֹ אוֹר הַתּוֹרָה שֶׁמֵּאִיר אֶת לִבֵּנוּ.',
@@ -1229,7 +1229,7 @@ export const DEFAULT_KIDS_EPISODES = [
       {
         title: '״וְעָשׂוּ לִי מִקְדָּשׁ וְשָׁכַנְתִּי בְּתוֹכָם״',
         image: './assets/images/kids/terumah-4.jpg',
-        audio: './audio/kids/terumah-4.wav',
+        audio: './audio/kids/terumah-4.mp3',
         duration: 15,
         motion: 'zoom-out',
         caption: 'הַמִּשְׁכָּן הָיָה בַּיִת מְיֻחָד שֶׁל קְדֻשָּׁה וְשָׁלוֹם בְּאֶמְצַע הַמִּדְבָּר, וְעָנָן זוֹהֵר וְרַךְ שָׁרָה מֵעָלָיו. ה׳ הִבְטִיחַ שֶׁכָּל מָקוֹם שֶׁיֵּשׁ בּוֹ תּוֹרָה, תְּפִלָּה וְחֶסֶד — הוּא מְמַלֵּא אוֹתוֹ בִּבְרָכָה!',

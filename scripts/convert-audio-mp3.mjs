@@ -7,6 +7,11 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const AUDIO_DIR = path.join(ROOT, 'audio');
+let FFMPEG = process.env.FFMPEG_PATH || 'ffmpeg';
+try {
+  const mod = await import('ffmpeg-static');
+  if (mod.default) FFMPEG = mod.default;
+} catch { /* system ffmpeg */ }
 
 function walk(dir) {
   const out = [];
@@ -19,11 +24,22 @@ function walk(dir) {
 }
 
 function duration(file) {
-  const out = execFileSync('ffprobe', [
-    '-v', 'error', '-show_entries', 'format=duration',
-    '-of', 'default=noprint_wrappers=1:nokey=1', file,
-  ], { encoding: 'utf8' });
-  return Number(out.trim());
+  try {
+    const out = execFileSync('ffprobe', [
+      '-v', 'error', '-show_entries', 'format=duration',
+      '-of', 'default=noprint_wrappers=1:nokey=1', file,
+    ], { encoding: 'utf8' });
+    const value = Number(out.trim());
+    if (Number.isFinite(value) && value > 0) return value;
+  } catch { /* fall through to ffmpeg parsing */ }
+  try {
+    execFileSync(FFMPEG, ['-i', file], { encoding: 'utf8' });
+  } catch (error) {
+    const text = `${error.stdout || ''}${error.stderr || ''}`;
+    const match = /Duration:\s*(\d+):(\d+):([\d.]+)/.exec(text);
+    if (match) return Number(match[1]) * 3600 + Number(match[2]) * 60 + Number(match[3]);
+  }
+  return NaN;
 }
 
 const wavs = walk(AUDIO_DIR);
@@ -40,7 +56,7 @@ for (const wav of wavs) {
   const mp3 = wav.replace(/\.wav$/i, '.mp3');
   const wavSize = statSync(wav).size;
   const wavDuration = duration(wav);
-  execFileSync('ffmpeg', [
+  execFileSync(FFMPEG, [
     '-y', '-v', 'error', '-i', wav,
     '-vn', '-ac', '1', '-codec:a', 'libmp3lame', '-b:a', '96k',
     '-map_metadata', '-1', mp3,

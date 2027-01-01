@@ -33,15 +33,27 @@ async function writeBlobJson(key, data) {
   });
 }
 
+
+function normalizeAudioRefs(state) {
+  if (!state || !Array.isArray(state.audio)) return state;
+  for (const item of state.audio) {
+    if (typeof item?.file === "string" && /\.wav$/i.test(item.file)) {
+      item.file = item.file.replace(/\.wav$/i, ".mp3");
+      if (item.mime === "audio/wav") item.mime = "audio/mpeg";
+    }
+  }
+  return state;
+}
+
 export async function readState() {
   if (!bundledState) {
     const file = path.join(process.cwd(), "data", "state.json");
     bundledState = JSON.parse(await readFile(file, "utf8"));
   }
   const stored = await readBlobJson(STATE_KEY);
-  if (stored && Number(stored.contentRevision || 0) >= Number(bundledState.contentRevision || 0)) return stored;
+  if (stored && Number(stored.contentRevision || 0) >= Number(bundledState.contentRevision || 0)) return normalizeAudioRefs(stored);
   if (stored) writeState(bundledState).catch(() => {});
-  return bundledState;
+  return normalizeAudioRefs(bundledState);
 }
 
 export async function writeState(state) { await writeBlobJson(STATE_KEY, state); }
