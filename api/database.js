@@ -46,6 +46,7 @@ export default async function handler(req, res) {
   try {
     payload.audio = await normalizeAudio(payload.audio || []);
     payload.version = 1;
+    payload.contentRevision = Number((await readState()).contentRevision || 0);
     await writeState(payload);
     return json(res, await readState());
   } catch (error) {
