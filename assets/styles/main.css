@@ -5025,3 +5025,13 @@ body {
   .tool-sep { display: none; }
   .tool-btn { min-width: 42px; height: 42px; }
 }
+
+/* Six-item bottom nav incl. kids on phones */
+@media screen and (max-width: 720px) {
+  .mobile-nav button { padding-inline: 2px; }
+  .mobile-nav button span { font-size: 11px; }
+  .mobile-nav svg { width: 21px; height: 21px; }
+}
+@media screen and (max-width: 720px) {
+  .mobile-nav { grid-template-columns: repeat(6, 1fr); }
+}
