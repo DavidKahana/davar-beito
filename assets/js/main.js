@@ -1352,10 +1352,15 @@ export function showScholarsGlossary(kindFilter = 'all', q = '', letterFilter = 
 
   const lettersPresent = new Set(allActive.map(x => x.letter));
 
+  const totalPersons = allActive.filter(x => x.p.kind !== 'book').length;
+  const totalBooks = allActive.length - totalPersons;
+  const totalCited = allActive.filter(x => x.mentions.length > 0).length;
+
   const filtered = allActive
-    .filter(({ p, letter }) => {
+    .filter(({ p, mentions, letter }) => {
       if (kindFilter === 'person' && p.kind === 'book') return false;
       if (kindFilter === 'book' && p.kind !== 'book') return false;
+      if (kindFilter === 'cited' && mentions.length === 0) return false;
       if (letterFilter !== 'all' && letter !== letterFilter) return false;
       if (!normQ) return true;
       return normalizeSearchText([p.name, p.bio, p.author, ...(p.aliases || [])].join(' ')).includes(normQ);
@@ -1372,12 +1377,13 @@ export function showScholarsGlossary(kindFilter = 'all', q = '', letterFilter = 
       <div class="page-head-copy">
         <nav class="breadcrumb"><button type="button" data-home>דף הבית</button> <span>←</span> <span>מילון האתר</span></nav>
         <h2>אוצר הרבנים והספרים</h2>
+        <p style="margin:6px 0 0;font-size:14px;color:var(--muted)">${allActive.length} ערכים פעילים · ${totalPersons} רבנים ופרשנים · ${totalBooks} ספרים וחיבורים · ${totalCited} מוזכרים בדברי התורה</p>
       </div>
-      <button type="button" class="btn-outline" data-home>חזרה לדף הראשי</button>
+      <button type="button" class="btn-outline" id="randomScholarBtn">✦ ערך אקראי</button>
     </div>
 
     <div class="book-controls">
-      <input id="glossarySearch" type="search" value="${esc(q)}" placeholder="חיפוש רב, פרשן, ספר או תקופה…" style="flex:1;min-width:200px;border:1px solid var(--border-strong);border-radius:8px;padding:8px 12px;background:var(--bg-top)">
+      <input id="glossarySearch" type="search" value="${esc(q)}" placeholder="חיפוש רב, פרשן, ספר או כינוי…" style="flex:1;min-width:200px;border:1px solid var(--border-strong);border-radius:8px;padding:8px 12px;background:var(--bg-top)">
       <label style="display:inline-flex;align-items:center;gap:8px">
         מיון:
         <select id="glossarySort">
@@ -1390,8 +1396,9 @@ export function showScholarsGlossary(kindFilter = 'all', q = '', letterFilter = 
 
     <div class="filter-chips" role="group" aria-label="סינון לפי סוג">
       <button type="button" class="filter-chip" data-gkind="all" aria-pressed="${kindFilter === 'all'}">הכול (${allActive.length})</button>
-      <button type="button" class="filter-chip" data-gkind="person" aria-pressed="${kindFilter === 'person'}">רבנים ופרשנים (${allActive.filter(x => x.p.kind !== 'book').length})</button>
-      <button type="button" class="filter-chip" data-gkind="book" aria-pressed="${kindFilter === 'book'}">ספרים וחיבורים (${allActive.filter(x => x.p.kind === 'book').length})</button>
+      <button type="button" class="filter-chip" data-gkind="person" aria-pressed="${kindFilter === 'person'}">רבנים ופרשנים (${totalPersons})</button>
+      <button type="button" class="filter-chip" data-gkind="book" aria-pressed="${kindFilter === 'book'}">ספרים וחיבורים (${totalBooks})</button>
+      <button type="button" class="filter-chip" data-gkind="cited" aria-pressed="${kindFilter === 'cited'}">מוזכרים בדברי התורה (${totalCited})</button>
     </div>
 
     <div class="alefbet-bar" role="group" aria-label="סינון לפי אות">
@@ -1423,7 +1430,7 @@ export function showScholarsGlossary(kindFilter = 'all', q = '', letterFilter = 
 
             ${sampleMentions.length ? `
               <div class="glossary-parsha-pills">
-                ${sampleMentions.map((t, idx) => `<button type="button" class="glossary-parsha-pill" data-gp-s="${esc(t.section)}" data-gp-i="${esc(t.item)}" data-gp-t="${esc(t.title)}">${esc(t.item)}</button>`).join('')}
+                ${sampleMentions.map((t) => `<button type="button" class="glossary-parsha-pill" data-gp-s="${esc(t.section)}" data-gp-i="${esc(t.item)}" data-gp-t="${esc(t.title)}">${esc(t.item)}</button>`).join('')}
                 ${mentions.length > 3 ? `<span class="coming-soon-pill">+${mentions.length - 3}</span>` : ''}
               </div>
             ` : ''}
@@ -1442,7 +1449,25 @@ export function showScholarsGlossary(kindFilter = 'all', q = '', letterFilter = 
   `;
 
   app.querySelectorAll('[data-home]').forEach(b => b.onclick = home);
-  document.getElementById('glossarySearch').oninput = e => showScholarsGlossary(kindFilter, e.target.value, letterFilter, sortMode);
+  document.getElementById('randomScholarBtn')?.addEventListener('click', () => {
+    const pool = filtered.length ? filtered : allActive;
+    if (!pool.length) return;
+    const pick = pool[Math.floor(Math.random() * pool.length)];
+    openScholarDialog(pick.id);
+  });
+  const searchInput = document.getElementById('glossarySearch');
+  if (searchInput) {
+    searchInput.oninput = e => {
+      const val = e.target.value;
+      const pos = e.target.selectionStart ?? val.length;
+      showScholarsGlossary(kindFilter, val, letterFilter, sortMode);
+      const nextInput = document.getElementById('glossarySearch');
+      if (nextInput) {
+        nextInput.focus();
+        try { nextInput.setSelectionRange(pos, pos); } catch {}
+      }
+    };
+  }
   document.getElementById('glossarySort').onchange = e => showScholarsGlossary(kindFilter, q, letterFilter, e.target.value);
   app.querySelectorAll('[data-gkind]').forEach(b => b.onclick = () => showScholarsGlossary(b.dataset.gkind, q, letterFilter, sortMode));
   app.querySelectorAll('[data-gletter]').forEach(b => b.onclick = () => showScholarsGlossary(kindFilter, q, b.dataset.gletter, sortMode));
