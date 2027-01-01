@@ -40,13 +40,13 @@ export function getTeachingAudio(t) {
 export function audioFileName(t) {
   const audio = getTeachingAudio(t);
   if (audio?.dataUrl) return audio.dataUrl;
-  if (audio?.file) return `./audio/${audio.file}`;
+  if (audio?.file) return `./audio/${audio.file.replace(/\.wav$/i, '.mp3')}`;
   let hash = 2166136261;
   for (const ch of JSON.stringify([t.section, t.item, t.title])) {
     hash ^= ch.charCodeAt(0);
     hash = Math.imul(hash, 16777619);
   }
-  return `./audio/torah-${(hash >>> 0).toString(16).padStart(8, '0')}.wav`;
+  return `./audio/torah-${(hash >>> 0).toString(16).padStart(8, '0')}.mp3`;
 }
 
 // Persistence & Save Queue

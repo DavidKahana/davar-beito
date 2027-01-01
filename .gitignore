@@ -22,3 +22,6 @@ dist/
 Thumbs.db
 desktop.ini
 *.log
+
+# Original recordings stay local; the site serves MP3
+audio/**/*.wav
