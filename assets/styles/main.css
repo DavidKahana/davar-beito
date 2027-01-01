@@ -4827,3 +4827,180 @@ dialog::backdrop {
 @media screen and (max-width: 720px) {
   .kids-library-section .section-head span { border-right: 0; padding-right: 0; }
 }
+
+/* ============================================================
+   Premium editorial layer — parchment, deep green, fine gold
+   ============================================================ */
+:root {
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;
+  --radius-card: 24px;
+  --shadow-card: 0 1px 2px rgba(27,34,28,.04), 0 16px 40px -24px rgba(27,34,28,.28);
+  --shadow-lift: 0 2px 4px rgba(27,34,28,.05), 0 24px 48px -24px rgba(27,34,28,.34);
+}
+body {
+  background:
+    radial-gradient(900px 420px at 85% -80px, rgba(165,128,67,.13), transparent 62%),
+    radial-gradient(760px 380px at 8% 120px, rgba(39,66,52,.08), transparent 60%),
+    linear-gradient(180deg, var(--bg-top) 0, var(--bg) 560px, var(--bg) 100%);
+  text-rendering: optimizeLegibility;
+}
+::selection { background: rgba(165,128,67,.28); }
+.wrap { max-width: 1200px; padding: 40px 24px 88px; }
+
+/* Topbar */
+.topbar {
+  height: 76px;
+  border-bottom: 1px solid color-mix(in srgb, var(--gold) 34%, transparent);
+  box-shadow: 0 12px 32px -28px rgba(27,34,28,.45);
+}
+.brand { font-size: 26px; gap: 12px; }
+.brand-mark {
+  width: 42px; height: 42px; font-size: 22px;
+  box-shadow: inset 0 0 0 1px rgba(230,209,163,.5), 0 8px 18px -10px rgba(25,44,34,.7);
+}
+.top-nav { gap: 4px; padding: 4px; border: 1px solid var(--border); border-radius: 999px; background: color-mix(in srgb, var(--surface) 72%, transparent); }
+.nav-item { min-height: 44px; display: inline-flex; align-items: center; padding: 8px 16px; font-size: 14px; }
+.nav-item.is-active { background: var(--accent); color: var(--accent-ink); box-shadow: 0 8px 18px -12px rgba(25,44,34,.8); }
+.icon-btn { width: 44px; height: 44px; }
+.top-donate, .install-app { min-height: 44px; padding: 8px 18px; }
+.top-donate { background: var(--gold-soft); border-color: color-mix(in srgb, var(--gold) 72%, transparent); }
+
+/* Hero */
+.hero-card {
+  border-radius: 32px;
+  padding: 64px 56px;
+  margin-bottom: 32px;
+  border-color: color-mix(in srgb, var(--gold) 38%, transparent);
+  box-shadow: var(--shadow-lift), inset 0 0 0 1px rgba(255,255,255,.55), inset 0 0 0 9px rgba(255,254,251,.28);
+}
+.hero-eyebrow { padding: 8px 16px; background: rgba(255,254,251,.78); backdrop-filter: blur(8px); }
+.hero-copy h1 { font-size: clamp(52px, 6vw, 76px); margin: 16px 0 12px; }
+.hero-copy p { font-size: 18px; line-height: 1.75; max-width: 520px; }
+.hero-quick-actions { gap: 12px; margin-top: 24px; }
+.pill-action { min-height: 48px; padding: 12px 20px; font-size: 14px; background: rgba(255,254,251,.82); backdrop-filter: blur(8px); }
+.search-box-wrap {
+  padding: 16px; border-radius: 24px;
+  border-color: color-mix(in srgb, var(--gold) 36%, transparent);
+  background: rgba(255,254,251,.9);
+  box-shadow: var(--shadow-lift);
+}
+.search-form { padding: 4px; border-radius: 16px; }
+.search-form input { height: 48px; font-size: 16px; }
+.search-submit { height: 48px; padding: 0 24px; border-radius: 12px; font-size: 15px; }
+.search-meta-row { margin-top: 12px; font-size: 12.5px; }
+
+/* Dark feature heroes */
+.weekly-feature, .podcast-hero, .kids-hero, .topics-hero {
+  border-radius: 32px;
+  border: 1px solid rgba(230,209,163,.42);
+  box-shadow: var(--shadow-lift), inset 0 0 0 1px rgba(255,255,255,.06), inset 0 0 0 9px rgba(255,255,255,.025);
+}
+.weekly-feature { padding: 48px; }
+.weekly-main h2, .podcast-hero h1, .podcast-hero h2 { letter-spacing: -.02em; }
+.weekly-cta, .podcast-hero-actions button, .podcast-hero-actions a { min-height: 52px; border-radius: 999px; box-shadow: 0 14px 28px -16px rgba(0,0,0,.65); }
+.podcast-stat { border-radius: 20px; backdrop-filter: blur(10px); }
+.podcast-stat strong { font-variant-numeric: tabular-nums; }
+
+/* Section rhythm */
+.section-head { margin: 48px 0 24px; align-items: end; }
+.section-head h2 { font-size: 34px; line-height: 1.2; }
+.section-head span { font-size: 14px; }
+.spotlight-grid { margin-bottom: 48px; }
+.shelf, .items-grid, .glossary-grid, .topic-collections-grid, .audio-showcase-grid { gap: 16px; }
+
+/* Cards */
+.book-card, .item-card, .glossary-card, .topic-collection-card, .explore-tile,
+.daily-card, .audio-episode-card, .teaching-card, .kids-episode-card, .kids-q-card {
+  border-radius: var(--radius-card);
+  border-color: color-mix(in srgb, var(--gold) 30%, var(--border));
+  box-shadow: var(--shadow-card);
+}
+.book-card, .item-card, .glossary-card, .topic-collection-card, .explore-tile, .audio-episode-card {
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.book-card:hover, .item-card:hover, .glossary-card:hover, .topic-collection-card:hover,
+.explore-tile:hover, .audio-episode-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lift);
+  border-color: color-mix(in srgb, var(--gold) 62%, transparent);
+}
+.book-name, .item-card-title, .glossary-card h3, .topic-collection-card h3 { line-height: 1.3; }
+.book-count, .audio-mini-tag, .filter-chip, .topic-chip { font-variant-numeric: tabular-nums; }
+.filter-chip, .topic-chip, .btn-outline, .filter-toggle { min-height: 44px; }
+.episode-row { border-radius: 20px; }
+.episode-row:hover { border-color: color-mix(in srgb, var(--gold) 55%, transparent); }
+.audio-play-trigger { min-width: 48px; min-height: 48px; box-shadow: 0 10px 22px -14px rgba(25,44,34,.8); }
+
+/* Kids */
+.kids-hero { padding: 48px; margin-bottom: 32px; }
+.kids-hero h1 { font-size: clamp(40px, 5vw, 56px); }
+.kids-pill { padding: 8px 16px; backdrop-filter: blur(8px); }
+.kids-episode-card { padding: 32px; }
+.kids-cinema { border-radius: 24px; }
+.kids-parsha-chip { border-radius: 20px; box-shadow: var(--shadow-card); }
+.kids-q-opt { min-height: 52px; border-radius: 16px; }
+
+/* Dock + footer */
+.audio-dock {
+  bottom: 20px; border-radius: 24px; padding: 12px 16px;
+  background: rgba(22,35,28,.96);
+  box-shadow: 0 28px 64px -24px rgba(10,18,13,.65), inset 0 0 0 1px rgba(230,209,163,.12);
+}
+.dock-btn { height: 44px; min-width: 44px; }
+.dock-btn.play { width: 52px; height: 52px; }
+.footer { margin-top: 64px; padding: 32px 0 8px; border-top: 1px solid color-mix(in srgb, var(--gold) 34%, transparent); }
+
+@media screen and (max-width: 720px) {
+  .wrap { padding: 20px 16px 104px; }
+  .topbar {
+    height: calc(64px + env(safe-area-inset-top, 0px));
+    padding: env(safe-area-inset-top, 0px) 12px 0;
+    background: color-mix(in srgb, var(--bg-top) 92%, transparent);
+    backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  }
+  .brand { font-size: 21px; gap: 8px; }
+  .brand-mark { width: 40px; height: 40px; }
+  .top-utils { gap: 4px; }
+  .icon-btn { width: 44px; height: 44px; }
+  .install-app { min-height: 44px; padding: 0 8px; }
+  .top-donate { min-height: 44px; padding: 0 16px; }
+
+  .hero-card { padding: 32px 20px 20px; border-radius: 28px; gap: 24px; margin-bottom: 20px; }
+  .hero-copy h1 { font-size: 52px; }
+  .hero-copy p { font-size: 16px; line-height: 1.7; }
+  .hero-quick-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .pill-action { justify-content: center; padding: 12px 8px; white-space: nowrap; }
+  .search-box-wrap { padding: 12px; border-radius: 20px; }
+  .search-submit { padding: 0 20px; }
+
+  .weekly-feature, .podcast-hero, .kids-hero, .topics-hero { border-radius: 28px; }
+  .weekly-feature { padding: 32px 20px; }
+  .section-head { margin: 40px 0 20px; }
+  .section-head h2 { font-size: 30px; }
+  .shelf, .items-grid, .glossary-grid, .topic-collections-grid, .audio-showcase-grid { gap: 12px; }
+  .book-card, .item-card, .glossary-card, .topic-collection-card, .explore-tile, .daily-card, .audio-episode-card { border-radius: 20px; }
+  .kids-hero { padding: 28px 20px 20px; }
+  .kids-hero-pills { width: 100%; flex-wrap: nowrap; }
+  .kids-pill { flex: 1 1 0; padding: 8px 4px; font-size: 12.5px; text-align: center; white-space: nowrap; }
+  .kids-episode-card { padding: 24px 16px 20px; border-radius: 24px; }
+
+  .mobile-nav {
+    left: 12px; right: 12px;
+    bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+    height: 68px; padding: 6px;
+    border: 1px solid color-mix(in srgb, var(--gold) 42%, transparent);
+    border-radius: 24px;
+    background: color-mix(in srgb, var(--surface) 92%, transparent);
+    backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+    box-shadow: 0 20px 44px -22px rgba(27,34,28,.5);
+  }
+  .mobile-nav button { min-height: 54px; border-radius: 18px; gap: 2px; }
+  .mobile-nav button.is-active { background: var(--accent); color: var(--accent-ink); box-shadow: 0 10px 22px -14px rgba(25,44,34,.85); }
+  .mobile-nav button.is-active svg { stroke: var(--hero-gold); }
+  .audio-dock { left: 12px; right: 12px; bottom: calc(88px + env(safe-area-inset-bottom, 0px)); border-radius: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .book-card, .item-card, .glossary-card, .topic-collection-card, .explore-tile, .audio-episode-card { transition: none; }
+  .book-card:hover, .item-card:hover, .glossary-card:hover, .topic-collection-card:hover, .explore-tile:hover, .audio-episode-card:hover { transform: none; }
+}
