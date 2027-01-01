@@ -23,6 +23,7 @@
 - **User-facing language:** Hebrew (`RTL`), clean and concise.
 - **Authentic content only:** NEVER generate AI-written Divrei Torah or fake filler teachings. Preserve only the user's real teachings.
 - **Audio safety:** Send ONLY pure vocalized Hebrew text inside TTS `contents` — zero instructions/prompts. Sanity-check before calling TTS so quota is never wasted.
-- **Security:** NEVER save API keys in project files. Do NOT expose public admin links in the UI (admin stays behind `/admin` / `Ctrl+Shift+A` + server-side auth).
+- **Security:** NEVER save API keys in project files. Do NOT expose public admin links in the UI (admin stays behind `/admin` / `Ctrl+Shift+A` + server-side auth). Never upload `.env` or passwords to GitHub.
+- **Git workflow:** After every change in the project, automatically commit and push to `main` on GitHub without asking.
 - **UI taste:** Clean editorial layout — no cluttered badges/watermarks on library cards, no "חזרה לספרייה" clutter buttons, subtle inline scholar links, clean print sheets without browser English URL/date footers.
 - **Backward compatibility:** Preserve Cloudflare `_worker.js` / D1 / R2 API contract at all times.

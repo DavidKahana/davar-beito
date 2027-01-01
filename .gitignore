@@ -14,10 +14,6 @@ tools/
 __pycache__/
 *.pyc
 
-# Large raw audio files; converted MP3s are committed for Vercel
-audio/*.wav
-audio/kids/
-
 # Build / packaged archives
 dist/
 
