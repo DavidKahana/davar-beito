@@ -34,12 +34,13 @@ async function writeBlobJson(key, data) {
 }
 
 export async function readState() {
-  const stored = await readBlobJson(STATE_KEY);
-  if (stored) return stored;
   if (!bundledState) {
     const file = path.join(process.cwd(), "data", "state.json");
     bundledState = JSON.parse(await readFile(file, "utf8"));
   }
+  const stored = await readBlobJson(STATE_KEY);
+  if (stored && Number(stored.contentRevision || 0) >= Number(bundledState.contentRevision || 0)) return stored;
+  if (stored) writeState(bundledState).catch(() => {});
   return bundledState;
 }
 
