@@ -14,8 +14,9 @@ tools/
 __pycache__/
 *.pyc
 
-# Large raw audio files (1 GB — served via Cloudflare R2 in production)
-audio/
+# Large raw audio files; converted MP3s are committed for Vercel
+audio/*.wav
+audio/kids/
 
 # Build / packaged archives
 dist/

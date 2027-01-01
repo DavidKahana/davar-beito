@@ -1,0 +1,7 @@
+{
+  "name": "davar-beito",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@vercel/blob": "3.0.1" }
+}
+
