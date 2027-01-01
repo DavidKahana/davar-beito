@@ -26,7 +26,7 @@ export default async function handler(req, res) {
   const url = new URL(req.url, `https://${req.headers.host}`);
   if (req.method === "GET") {
     const state = stateForRequest(req, await readState());
-    if (url.searchParams.get("format") === "js") {
+    if (url.searchParams.get("format") === "js" || url.pathname.endsWith(".js")) {
       res.statusCode = 200;
       res.setHeader("Content-Type", "application/javascript; charset=utf-8");
       res.setHeader("Cache-Control", "no-store");
